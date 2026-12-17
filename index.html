@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="GTechJobs — real-time IT job portal for Ahmedabad & Vadodara. Live openings from top Gujarat software companies with direct official apply links.">
+<title>GTechJobs — Live IT Jobs in Ahmedabad &amp; Vadodara</title>
+<style>
+:root{
+  --bg:#0a0e17;--bg2:#0f1522;--card:#131a2a;--card2:#182136;--line:#233049;
+  --tx:#e8edf7;--tx2:#9aa8c0;--tx3:#5f6f8d;
+  --acc:#22d3ee;--acc2:#34d399;--warn:#fbbf24;--hot:#fb7185;
+  --grad:linear-gradient(90deg,#22d3ee,#34d399);
+  --r:14px;--sh:0 8px 30px rgba(0,0,0,.35);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--tx);font-family:'Segoe UI',system-ui,-apple-system,Roboto,Arial,sans-serif;line-height:1.55;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;background:
+ radial-gradient(700px 340px at 85% -10%,rgba(34,211,238,.09),transparent 60%),
+ radial-gradient(600px 300px at 0% 0%,rgba(52,211,153,.07),transparent 55%);pointer-events:none;z-index:0}
+a{color:var(--acc);text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+input,select,textarea{font-family:inherit;color:var(--tx);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;width:100%;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--acc)}
+::placeholder{color:var(--tx3)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px;position:relative;z-index:1}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(10,14,23,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hbar{display:flex;align-items:center;gap:14px;padding:12px 0;flex-wrap:wrap}
+.logo{font-size:21px;font-weight:800;letter-spacing:.3px;white-space:nowrap;display:flex;align-items:center;gap:8px}
+.logo .dot{width:11px;height:11px;border-radius:50%;background:var(--acc2);box-shadow:0 0 10px var(--acc2);animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.logo b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+nav .nv{padding:8px 13px;border-radius:9px;color:var(--tx2);font-size:14px;font-weight:600;transition:.18s}
+nav .nv:hover{color:var(--tx);background:var(--card)}
+nav .nv.on{color:var(--acc);background:rgba(34,211,238,.1)}
+.live-pill{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:700;color:var(--acc2);background:rgba(52,211,153,.1);border:1px solid rgba(52,211,153,.35);border-radius:999px;padding:5px 12px;white-space:nowrap}
+.live-pill .d{width:8px;height:8px;border-radius:50%;background:var(--acc2);animation:pulse 1.4s infinite}
+
+/* ---------- hero ---------- */
+.hero{padding:44px 0 8px;text-align:center}
+.hero h1{font-size:clamp(1.7rem,4.6vw,3rem);font-weight:800;letter-spacing:-.5px;margin-bottom:12px}
+.hero h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--tx2);font-size:clamp(.95rem,2vw,1.1rem);max-width:640px;margin:0 auto}
+.stats-strip{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:22px 0 6px}
+.stat-chip{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 18px;min-width:120px}
+.stat-chip .n{font-size:20px;font-weight:800;color:var(--acc)}
+.stat-chip .l{font-size:11.5px;color:var(--tx2);text-transform:uppercase;letter-spacing:.6px}
+
+/* ---------- search panel ---------- */
+.search-panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:20px 0 14px;box-shadow:var(--sh)}
+.srow{display:grid;grid-template-columns:1.5fr .9fr .9fr auto;gap:10px}
+.srow2{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap;align-items:center}
+.chip{padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);color:var(--tx2);font-size:13px;font-weight:600;transition:.15s;white-space:nowrap}
+.chip:hover{border-color:var(--acc);color:var(--tx)}
+.chip.on{background:rgba(34,211,238,.14);border-color:var(--acc);color:var(--acc)}
+.chip.on.f{background:rgba(52,211,153,.14);border-color:var(--acc2);color:var(--acc2)}
+.lbl{font-size:11.5px;font-weight:700;color:var(--tx3);text-transform:uppercase;letter-spacing:.7px;margin-bottom:6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--grad);color:#04121a;font-weight:800;font-size:14px;padding:11px 18px;border-radius:10px;transition:.18s;white-space:nowrap}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 18px rgba(34,211,238,.3)}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--tx2)}
+.btn.ghost:hover{border-color:var(--acc);color:var(--acc)}
+.btn.sm{padding:7px 12px;font-size:12.5px}
+.btn.apply{background:var(--grad);font-weight:800}
+.count-row{display:flex;align-items:center;gap:10px;margin:14px 2px;flex-wrap:wrap}
+.count-row .res{font-size:14px;color:var(--tx2)}
+.count-row .res b{color:var(--tx)}
+.sync-note{margin-left:auto;font-size:12.5px;color:var(--tx3);display:flex;align-items:center;gap:7px}
+.sync-note b{color:var(--acc2)}
+
+/* ---------- job cards ---------- */
+.jobs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px;padding-bottom:40px}
+.jcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:17px 17px 15px;position:relative;transition:.18s;display:flex;flex-direction:column}
+.jcard:hover{border-color:rgba(34,211,238,.45);transform:translateY(-2px);box-shadow:var(--sh)}
+.jcard.flash{animation:flash 2.4s ease-out}
+@keyframes flash{0%{background:rgba(52,211,153,.22);border-color:var(--acc2)}100%{background:var(--card)}}
+.jtop{display:flex;gap:12px;align-items:flex-start}
+.jlogo{width:46px;height:46px;border-radius:11px;flex:none;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;color:#04121a}
+.jmain{flex:1;min-width:0}
+.jtitle{font-size:16px;font-weight:750;line-height:1.3;color:var(--tx);cursor:pointer}
+.jtitle:hover{color:var(--acc)}
+.jcomp{font-size:13px;color:var(--tx2);margin-top:2px}
+.jloc{font-size:12px;color:var(--tx3);margin-top:1px}
+.bmsg{position:absolute;top:-9px;right:12px;background:var(--hot);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.5px;padding:3px 9px;border-radius:999px;text-transform:uppercase}
+.bmsg.new{background:var(--acc2);color:#04121a}
+.jmeta{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 10px}
+.tag{font-size:11.5px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--bg2);border:1px solid var(--line);color:var(--tx2)}
+.tag.sal{color:var(--warn);border-color:rgba(251,191,36,.35)}
+.tag.exp{color:var(--acc);border-color:rgba(34,211,238,.3)}
+.tag.fresh{color:var(--acc2);border-color:rgba(52,211,153,.35)}
+.jfoot{display:flex;align-items:center;gap:10px;margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}
+.ptime{font-size:12px;color:var(--tx3);white-space:nowrap}
+.jfoot .btn{margin-left:auto}
+.bkm{width:34px;height:34px;border-radius:9px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:15px;color:var(--tx3);transition:.15s;flex:none}
+.bkm:hover{border-color:var(--warn);color:var(--warn)}
+.bkm.on{color:var(--warn);border-color:var(--warn);background:rgba(251,191,36,.1)}
+
+/* ---------- detail view ---------- */
+.back{display:inline-flex;align-items:center;gap:7px;color:var(--tx2);font-size:13.5px;font-weight:600;margin:18px 0 12px;padding:8px 14px;border-radius:9px;border:1px solid var(--line)}
+.back:hover{color:var(--acc);border-color:var(--acc)}
+.dhero{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:var(--sh)}
+.dhero .jtop{align-items:center}
+.dhero h2{font-size:clamp(1.3rem,3.4vw,1.9rem);font-weight:800;letter-spacing:-.3px}
+.dgrid{display:grid;grid-template-columns:1fr 300px;gap:16px;margin-top:16px;padding-bottom:40px}
+.dbody{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.dside{display:flex;flex-direction:column;gap:14px}
+.sbox{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.sbox h4{font-size:13px;text-transform:uppercase;letter-spacing:.7px;color:var(--tx3);margin-bottom:10px}
+.kv{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.kv:last-child{border-bottom:none}
+.kv .k{color:var(--tx3)}.kv .v{color:var(--tx);font-weight:600;text-align:right}
+.jd h3{font-size:15.5px;font-weight:750;color:var(--acc);margin:20px 0 8px}
+.jd h3:first-child{margin-top:0}
+.jd p{color:var(--tx2);font-size:14.2px;margin-bottom:10px}
+.jd ul{margin:0 0 12px 18px;color:var(--tx2);font-size:14.2px}
+.jd li{margin-bottom:6px}
+.jd li::marker{color:var(--acc)}
+
+/* ---------- misc views ---------- */
+.vhead{padding:34px 0 6px}
+.vhead h1{font-size:clamp(1.5rem,3.6vw,2.1rem);font-weight:800}
+.vhead p{color:var(--tx2);margin-top:6px;font-size:14.5px}
+.empty{text-align:center;padding:60px 20px;color:var(--tx3)}
+.empty .ic{font-size:42px;margin-bottom:12px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;padding-bottom:40px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.kpi .n{font-size:30px;font-weight:800;color:var(--acc)}
+.kpi .n.g{color:var(--acc2)}.kpi .n.w{color:var(--warn)}
+.kpi .l{font-size:12.5px;color:var(--tx2);margin-top:4px}
+table.tb{width:100%;border-collapse:collapse;font-size:13.5px}
+.tb th{text-align:left;color:var(--tx3);font-size:11.5px;text-transform:uppercase;letter-spacing:.6px;padding:10px 12px;border-bottom:1px solid var(--line)}
+.tb td{padding:10px 12px;border-bottom:1px solid rgba(35,48,73,.5);color:var(--tx2)}
+.tb tr:hover td{background:rgba(34,211,238,.04)}
+.twrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--r);margin-bottom:16px}
+.ok{color:var(--acc2);font-weight:700}.bad{color:var(--hot);font-weight:700}.pnd{color:var(--warn);font-weight:700}
+
+/* ---------- toast / modal ---------- */
+#toasts{position:fixed;bottom:18px;right:18px;z-index:200;display:flex;flex-direction:column;gap:10px;max-width:92vw}
+.toast{background:var(--card2);border:1px solid var(--acc2);border-radius:12px;padding:12px 16px;font-size:13.5px;box-shadow:var(--sh);animation:tin .3s;display:flex;gap:10px;align-items:flex-start}
+@keyframes tin{from{transform:translateX(30px);opacity:0}}
+.toast .t{color:var(--acc2);font-weight:800}
+.modal-bg{position:fixed;inset:0;background:rgba(4,8,15,.72);z-index:150;display:none;align-items:center;justify-content:center;padding:18px}
+.modal-bg.show{display:flex}
+.modal{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;max-width:480px;width:100%;max-height:88vh;overflow-y:auto;box-shadow:var(--sh)}
+.modal h3{font-size:18px;margin-bottom:14px}
+.mrow{margin-bottom:12px}
+footer{border-top:1px solid var(--line);padding:22px 0;margin-top:20px;color:var(--tx3);font-size:12.5px;text-align:center}
+footer b{color:var(--tx2)}
+.hide{display:none!important}
+
+@media (max-width:860px){
+  .srow{grid-template-columns:1fr 1fr}
+  .srow .btn{grid-column:1/-1}
+  .dgrid{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  .hbar{gap:8px;padding:10px 0}
+  nav{width:100%;order:3;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px}
+  nav .nv{padding:7px 11px;font-size:13px;flex:none}
+  .hero{padding:26px 0 4px}
+  .srow{grid-template-columns:1fr}
+  .jobs-grid{grid-template-columns:1fr}
+  .dhero{padding:18px}
+  .dbody{padding:18px}
+  .count-row .sync-note{margin-left:0;width:100%}
+}
+
+/* ---------- v2 additions: clear-filters + empty-state link ---------- */
+#btn-clear{flex:none}
+#btn-clear:hover{border-color:var(--hot);color:var(--hot)}
+.linklike{background:none;border:none;color:var(--acc);font-size:inherit;
+  text-decoration:underline;cursor:pointer;padding:0}
+.linklike:hover{color:#7ee3f5}
+#active-filters .chip{pointer-events:none}
+.count-row{row-gap:8px}
+
+/* ---------- v3: LinkedIn live-sync badges ---------- */
+.bmsg.li{position:absolute;top:10px;right:10px;background:#0a66c2;color:#fff;
+  font-size:10.5px;font-weight:700;padding:3px 9px;border-radius:20px;
+  letter-spacing:.4px;box-shadow:0 2px 10px rgba(10,102,194,.45)}
+.jcard .jtop{position:relative}
+
+/* ---------- v3b: badge positioning (Just Posted right, LinkedIn left of it) ---------- */
+.bmsg.li{top:-9px;right:auto;left:12px;background:#0a66c2;color:#fff;
+  font-size:10.5px;font-weight:700;padding:3px 9px;border-radius:20px;
+  letter-spacing:.4px;box-shadow:0 2px 10px rgba(10,102,194,.45);text-transform:none}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="hbar">
+    <div class="logo"><span class="dot"></span>GTech<b>Jobs</b></div>
+    <span class="live-pill"><span class="d"></span>LIVE</span>
+    <nav id="nav">
+      <button class="nv on" data-v="jobs">Jobs</button>
+      <button class="nv" data-v="saved">Saved</button>
+      <button class="nv" data-v="stats">Stats</button>
+      <button class="nv" data-v="alerts">Alerts</button>
+      <button class="nv" data-v="admin">Admin</button>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= JOBS VIEW ================= -->
+<section id="v-jobs">
+  <div class="hero">
+    <h1>Real-Time IT Jobs in <em>Ahmedabad &amp; Vadodara</em></h1>
+    <p>Live openings from Gujarat's software companies — Simform, TatvaSoft, Radixweb, eInfochips, Rishabh Software and more — <b>plus jobs auto-synced from LinkedIn every hour</b>. New postings appear at the top within moments of being posted.</p>
+    <div class="stats-strip">
+      <div class="stat-chip"><div class="n" id="h-total">—</div><div class="l">Live Jobs</div></div>
+      <div class="stat-chip"><div class="n" id="h-new">—</div><div class="l">New Today</div></div>
+      <div class="stat-chip"><div class="n" id="h-companies">—</div><div class="l">Companies</div></div>
+      <div class="stat-chip"><div class="n" id="h-sync">—</div><div class="l">Last Sync</div></div>
+    </div>
+  </div>
+
+  <div class="search-panel">
+    <div class="srow">
+      <div>
+        <div class="lbl">Search role, company or skill — filters as you type</div>
+        <input id="q" type="search" placeholder="Search roles, skills, companies…" autocomplete="off">
+      </div>
+      <div>
+        <div class="lbl">City</div>
+        <select id="f-city">
+          <option value="all">All Cities</option>
+          <option value="Ahmedabad">Ahmedabad</option>
+          <option value="Vadodara">Vadodara</option>
+          <option value="Remote">Remote / Hybrid</option>
+        </select>
+      </div>
+      <div>
+        <div class="lbl">Experience</div>
+        <select id="f-exp">
+          <option value="all">All Levels</option>
+          <option value="fresher">Fresher</option>
+          <option value="experienced">Experienced</option>
+        </select>
+      </div>
+      <div style="align-self:end"><button class="btn" id="btn-search" style="width:100%">Search</button></div>
+    </div>
+    <div class="srow2">
+      <span class="lbl" style="margin:0 4px 0 0">Popular:</span>
+      <button class="chip f-skill" data-s="Python">Python</button>
+      <button class="chip f-skill" data-s="React">React</button>
+      <button class="chip f-skill" data-s=".NET">.NET</button>
+      <button class="chip f-skill" data-s="Java">Java</button>
+      <button class="chip f-skill" data-s="Flutter">Flutter</button>
+      <button class="chip f-skill" data-s="Data">Data</button>
+      <button class="chip f-skill" data-s="QA">QA</button>
+      <button class="chip f-skill" data-s="DevOps">DevOps</button>
+      <button class="chip f-skill" data-s="Fresher">Fresher</button>
+      <span style="margin-left:auto" class="lbl">Posted within:</span>
+      <button class="chip f-date" data-d="1">Last 1 Hour</button>
+      <button class="chip f-date" data-d="0">Today</button>
+      <button class="chip f-date" data-d="7">This Week</button>
+      <button class="chip f-date on" data-d="all">Anytime</button>
+    </div>
+  </div>
+
+  <div class="count-row">
+    <div class="res" id="res-count"></div>
+    <div id="active-filters" style="display:flex;gap:7px;flex-wrap:wrap;align-items:center"></div>
+    <button class="btn ghost sm" id="btn-clear" style="margin-left:10px;display:none">✕ Clear Filters</button>
+    <div class="sync-note"><span class="live-pill" style="padding:3px 10px"><span class="d"></span></span>Auto-sync <b id="sync-min">1</b> min · next in <b id="sync-cd">60</b>s</div>
+  </div>
+
+  <div class="jobs-grid" id="jobs-grid"></div>
+</section>
+
+<!-- ================= JOB DETAIL VIEW ================= -->
+<section id="v-detail" class="hide">
+  <div id="detail-root"></div>
+</section>
+
+<!-- ================= SAVED VIEW ================= -->
+<section id="v-saved" class="hide">
+  <div class="vhead"><h1>Saved Jobs</h1><p>Jobs you bookmarked are stored in your browser and stay here on this device.</p></div>
+  <div class="count-row"><div class="res" id="saved-count"></div></div>
+  <div class="jobs-grid" id="saved-grid"></div>
+</section>
+
+<!-- ================= STATS VIEW ================= -->
+<section id="v-stats" class="hide">
+  <div class="vhead"><h1>Job Stats Dashboard</h1><p>Live market snapshot of IT hiring across Ahmedabad &amp; Vadodara.</p></div>
+  <div class="grid2" id="stats-kpis"></div>
+  <div class="grid2" id="stats-charts"></div>
+  <div class="twrap"><table class="tb" id="stats-top"></table></div>
+</section>
+
+<!-- ================= ALERTS VIEW ================= -->
+<section id="v-alerts" class="hide">
+  <div class="vhead"><h1>Job Alerts</h1><p>Create keyword alerts — when the sync engine finds a new matching job, a notification pops up instantly.</p></div>
+  <div class="search-panel" style="max-width:560px">
+    <div class="lbl">New alert keyword</div>
+    <div style="display:flex;gap:10px"><input id="al-kw" placeholder="e.g. React, Fresher, Data Analyst"><button class="btn" id="al-add">Add Alert</button></div>
+  </div>
+  <div class="jobs-grid" id="alerts-grid" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr))"></div>
+</section>
+
+<!-- ================= ADMIN VIEW ================= -->
+<section id="v-admin" class="hide">
+  <div class="vhead"><h1>Admin Panel</h1><p>Tracked companies and their official career pages, manual job publishing and the sync engine log.</p></div>
+
+  <div class="grid2" id="admin-kpis"></div>
+
+  <div class="search-panel" style="margin-bottom:16px">
+    <div class="lbl">🔗 LinkedIn Live Sync status</div>
+    <div id="li-status" style="font-size:13px;color:var(--tx2)">Checking LinkedIn guest API from this browser…</div>
+    <div style="font-size:12px;color:var(--tx3);margin-top:6px;line-height:1.6">
+      The portal tries to pull LinkedIn postings directly from your browser on every visit.
+      If your network/LinkedIn blocks it (CORS / rate-limit), the hourly GitHub Actions
+      auto-sync keeps <b>jobs.json</b> fresh — so new postings still appear automatically.</div>
+  </div>
+
+  <div class="twrap"><table class="tb" id="admin-src"></table></div>
+
+  <div style="display:flex;gap:10px;margin:0 0 16px;flex-wrap:wrap;align-items:center">
+    <button class="btn" id="sync-now">⟳ Sync Now</button>
+    <span class="lbl">Auto-sync interval:</span>
+    <select id="sync-int" style="width:auto"><option value="60">1 min</option><option value="90">1.5 min</option><option value="120">2 min</option></select>
+  </div>
+
+  <div class="search-panel">
+    <div class="lbl">➕ Add a job manually (appears instantly in the live list)</div>
+    <div class="srow" style="grid-template-columns:1.2fr 1fr .8fr .8fr .8fr">
+      <input id="aj-title" placeholder="Job title *">
+      <input id="aj-comp" placeholder="Company *">
+      <select id="aj-city"><option value="Ahmedabad">Ahmedabad</option><option value="Vadodara">Vadodara</option></select>
+      <input id="aj-sal" placeholder="Salary (e.g. ₹4–6 LPA)">
+      <input id="aj-url" placeholder="Official apply URL">
+    </div>
+    <div class="srow" style="grid-template-columns:.7fr 1fr .6fr;margin-top:10px">
+      <select id="aj-exp"><option value="experienced">Experienced</option><option value="fresher">Fresher</option></select>
+      <input id="aj-skills" placeholder="Skills (comma separated)">
+      <input id="aj-time" type="number" min="0" placeholder="Posted mins ago (0 = now)">
+    </div>
+    <div style="margin-top:10px"><textarea id="aj-jd" rows="3" placeholder="Job summary (optional)"></textarea></div>
+    <div style="margin-top:10px;text-align:right"><button class="btn" id="aj-add">Add Job</button></div>
+  </div>
+
+  <div class="twrap"><table class="tb" id="admin-log"></table></div>
+</section>
+
+<footer>
+  <b>GTechJobs</b> · Real-time IT job aggregator for Ahmedabad &amp; Vadodara ·
+  22 Gujarat software companies with direct links to their official careers pages ·
+  All apply links open the company's own portal — we never collect your data.
+</footer>
+</div>
+
+<div id="toasts"></div>
+
+<div class="modal-bg" id="modal-bg">
+  <div class="modal">
+    <h3 id="md-title"></h3>
+    <div id="md-body"></div>
+    <div style="text-align:right;margin-top:16px"><button class="btn ghost sm" id="md-close">Close</button></div>
+  </div>
+</div>
+
+<script>
+window.EMBEDDED_JOBS = {"companies": {"Simform": {"city": "Ahmedabad", "logo": "SF", "color": "#22d3ee", "careers": "https://www.simform.com/careers/", "website": "https://www.simform.com"}, "TatvaSoft": {"city": "Ahmedabad", "logo": "TS", "color": "#4f46e5", "careers": "https://www.tatvasoft.com/career", "website": "https://www.tatvasoft.com"}, "Radixweb": {"city": "Ahmedabad", "logo": "RX", "color": "#f97316", "careers": "https://radixweb.com/careers", "website": "https://radixweb.com"}, "eInfochips": {"city": "Ahmedabad", "logo": "EIC", "color": "#16a34a", "careers": "https://careers.smartrecruiters.com/EInfochips1", "website": "https://www.einfochips.com"}, "Hidden Brains": {"city": "Ahmedabad", "logo": "HB", "color": "#dc2626", "careers": "https://www.hiddenbrains.com/careers.html", "website": "https://www.hiddenbrains.com"}, "IndiaNIC": {"city": "Ahmedabad", "logo": "IN", "color": "#0ea5e9", "careers": "https://www.indianic.com/careers", "website": "https://www.indianic.com"}, "ManekTech": {"city": "Ahmedabad", "logo": "MT", "color": "#6366f1", "careers": "https://www.manektech.com/career/", "website": "https://www.manektech.com"}, "OpenXcell": {"city": "Ahmedabad", "logo": "OX", "color": "#f59e0b", "careers": "https://www.openxcell.com/company/career-and-culture", "website": "https://www.openxcell.com"}, "SoluLab": {"city": "Ahmedabad", "logo": "SL", "color": "#34d399", "careers": "https://www.solulab.com/career/", "website": "https://www.solulab.com"}, "Vrinsoft": {"city": "Ahmedabad", "logo": "VS", "color": "#fb7185", "careers": "https://www.vrinsofts.com/career.html", "website": "https://www.vrinsofts.com"}, "Sapphire Software Solutions": {"city": "Ahmedabad", "logo": "SS", "color": "#a78bfa", "careers": "https://www.sapphiresolutions.net/careers", "website": "https://www.sapphiresolutions.net"}, "TechMayntra": {"city": "Ahmedabad", "logo": "TM", "color": "#f472b6", "careers": "https://techmayntra.com/careers/", "website": "https://techmayntra.com"}, "Ahex Technologies": {"city": "Ahmedabad", "logo": "AH", "color": "#60a5fa", "careers": "https://www.ahex.co/careers", "website": "https://www.ahex.co"}, "iFlair": {"city": "Ahmedabad", "logo": "IF", "color": "#fbbf24", "careers": "https://www.iflair.com/career/", "website": "https://www.iflair.com"}, "SPEC INDIA": {"city": "Ahmedabad", "logo": "SI", "color": "#38bdf8", "careers": "https://www.spec-india.com/current-opening", "website": "https://www.spec-india.com"}, "7Span": {"city": "Ahmedabad", "logo": "7S", "color": "#c084fc", "careers": "https://7span.com/careers", "website": "https://7span.com"}, "Rishabh Software": {"city": "Vadodara", "logo": "RS", "color": "#22c55e", "careers": "https://www.rishabhsoft.com/careers", "website": "https://www.rishabhsoft.com"}, "L&T Technology Services": {"city": "Vadodara", "logo": "LT", "color": "#00b5e2", "careers": "https://www.ltts.com/careers", "website": "https://www.ltts.com"}, "Novumlogic": {"city": "Vadodara", "logo": "NL", "color": "#fb923c", "careers": "https://novumlogic.com/", "website": "https://novumlogic.com"}, "Pavans Group": {"city": "Vadodara", "logo": "PG", "color": "#4ade80", "careers": "https://pavansgroup.com/careers", "website": "https://pavansgroup.com"}, "Atyantik Technologies": {"city": "Vadodara", "logo": "AT", "color": "#facc15", "careers": "https://atyantik.com/careers", "website": "https://atyantik.com"}, "Collonmade": {"city": "Vadodara", "logo": "CM", "color": "#e879f9", "careers": "https://collonmade.com/careers", "website": "https://collonmade.com"}, "Oracle": {"city": "Ahmedabad", "logo": "OR", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/data-systems-software-engineer-2-at-oracle-4501101210", "website": "https://in.linkedin.com/jobs/view/data-systems-software-engineer-2-at-oracle-4501101210"}, "Tata Electronics": {"city": "Ahmedabad", "logo": "TA", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/senior-net-core-developer-at-tata-electronics-4499556428", "website": "https://in.linkedin.com/jobs/view/senior-net-core-developer-at-tata-electronics-4499556428"}, "Prudent Corporate Advisory Services Ltd.": {"city": "Ahmedabad", "logo": "PR", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/dotnet-developer-at-prudent-corporate-advisory-services-ltd-4492295117", "website": "https://in.linkedin.com/jobs/view/dotnet-developer-at-prudent-corporate-advisory-services-ltd-4492295117"}, "Trading Technologies": {"city": "Ahmedabad", "logo": "TR", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-%E2%80%93-react-typescript-python-snowflake-at-trading-technologies-4496922944", "website": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-%E2%80%93-react-typescript-python-snowflake-at-trading-technologies-4496922944"}, "Infilon Technologies Pvt ltd": {"city": "Ahmedabad", "logo": "IN", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/sr-net-developer-5%2B-years-immediate-joiner-ahmedabad-at-infilon-technologies-pvt-ltd-4501645403", "website": "https://in.linkedin.com/jobs/view/sr-net-developer-5%2B-years-immediate-joiner-ahmedabad-at-infilon-technologies-pvt-ltd-4501645403"}, "Neurensic": {"city": "Ahmedabad", "logo": "NE", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-%E2%80%93-react-typescript-python-snowflake-at-neurensic-4496834985", "website": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-%E2%80%93-react-typescript-python-snowflake-at-neurensic-4496834985"}, "Azilen Technologies": {"city": "Ahmedabad", "logo": "AZ", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/senior-software-engineer-net%2Bangular-at-azilen-technologies-4497607584", "website": "https://in.linkedin.com/jobs/view/senior-software-engineer-net%2Bangular-at-azilen-technologies-4497607584"}, "Ishan Technologies": {"city": "Ahmedabad", "logo": "IS", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/software-developer-python-%2B-postgresql-at-ishan-technologies-4488710018", "website": "https://in.linkedin.com/jobs/view/software-developer-python-%2B-postgresql-at-ishan-technologies-4488710018"}, "PRISHUSOFT": {"city": "Ahmedabad", "logo": "PR", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/asp-net-mvc-core-developer-at-prishusoft-4493431297", "website": "https://in.linkedin.com/jobs/view/asp-net-mvc-core-developer-at-prishusoft-4493431297"}, "unreconciled": {"city": "Ahmedabad", "logo": "UN", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/senior-python-developer-at-unreconciled-4501433527", "website": "https://in.linkedin.com/jobs/view/senior-python-developer-at-unreconciled-4501433527"}, "Arrow Electronics": {"city": "Ahmedabad", "logo": "AR", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/ai-ml-python-developer-at-arrow-electronics-4500855815", "website": "https://in.linkedin.com/jobs/view/ai-ml-python-developer-at-arrow-electronics-4500855815"}, "Accenture in India": {"city": "Ahmedabad", "logo": "AC", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/web-developer-at-accenture-in-india-4489445611", "website": "https://in.linkedin.com/jobs/view/web-developer-at-accenture-in-india-4489445611"}, "RCM-X": {"city": "Ahmedabad", "logo": "RC", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/senior-ai-engineer-%E2%80%93-tca-teammate-at-rcm-x-4498650227", "website": "https://in.linkedin.com/jobs/view/senior-ai-engineer-%E2%80%93-tca-teammate-at-rcm-x-4498650227"}, "atQor": {"city": "Ahmedabad", "logo": "AT", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/data-engineer-at-atqor-4497973755", "website": "https://in.linkedin.com/jobs/view/data-engineer-at-atqor-4497973755"}, "Milacron": {"city": "Ahmedabad", "logo": "MI", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/ai-bi-data-engineer-offshore-at-milacron-4429777179", "website": "https://in.linkedin.com/jobs/view/ai-bi-data-engineer-offshore-at-milacron-4429777179"}, "Adani Ports and SEZ": {"city": "Ahmedabad", "logo": "AD", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/sr-data-and-ai-specialist-at-adani-ports-and-sez-4448314624", "website": "https://in.linkedin.com/jobs/view/sr-data-and-ai-specialist-at-adani-ports-and-sez-4448314624"}, "Maxrotth Foods LTD": {"city": "Ahmedabad", "logo": "MA", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/data-analyst-at-maxrotth-foods-ltd-4494247275", "website": "https://in.linkedin.com/jobs/view/data-analyst-at-maxrotth-foods-ltd-4494247275"}, "Solvative": {"city": "Ahmedabad", "logo": "SO", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/data-engineer-immediate-joining-needed-at-solvative-4494108429", "website": "https://in.linkedin.com/jobs/view/data-engineer-immediate-joining-needed-at-solvative-4494108429"}, "Zorba AI": {"city": "Ahmedabad", "logo": "ZO", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/palantir-foundry-data-engineer-developer-at-zorba-ai-4499312676", "website": "https://in.linkedin.com/jobs/view/palantir-foundry-data-engineer-developer-at-zorba-ai-4499312676"}, "Rekruton Global IT Services": {"city": "Ahmedabad", "logo": "RE", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/data-scientist-iii-at-rekruton-global-it-services-4494789394", "website": "https://in.linkedin.com/jobs/view/data-scientist-iii-at-rekruton-global-it-services-4494789394"}, "GSTSahay": {"city": "Ahmedabad", "logo": "GS", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/data-scientist-executive-at-gstsahay-4490808894", "website": "https://in.linkedin.com/jobs/view/data-scientist-executive-at-gstsahay-4490808894"}, "Webito": {"city": "Ahmedabad", "logo": "WE", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/qa-analyst-at-webito-4495147494", "website": "https://in.linkedin.com/jobs/view/qa-analyst-at-webito-4495147494"}, "Script Assist": {"city": "Ahmedabad", "logo": "SC", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/qa-automation-engineer-playwright-typescript-at-script-assist-4498686850", "website": "https://in.linkedin.com/jobs/view/qa-automation-engineer-playwright-typescript-at-script-assist-4498686850"}, "TIGI HR": {"city": "Ahmedabad", "logo": "TI", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/quality-assurance-analyst-at-tigi-hr-4502115561", "website": "https://in.linkedin.com/jobs/view/quality-assurance-analyst-at-tigi-hr-4502115561"}, "Conga": {"city": "Ahmedabad", "logo": "CO", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/staff-quality-assurance-engineer-at-conga-4496936228", "website": "https://in.linkedin.com/jobs/view/staff-quality-assurance-engineer-at-conga-4496936228"}, "Kanerika Inc": {"city": "Ahmedabad", "logo": "KA", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/quality-assurance-engineer-at-kanerika-inc-4491147555", "website": "https://in.linkedin.com/jobs/view/quality-assurance-engineer-at-kanerika-inc-4491147555"}, "Adani Industry Cloud": {"city": "Ahmedabad", "logo": "AD", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/qa-engineer-at-adani-industry-cloud-4494330852", "website": "https://in.linkedin.com/jobs/view/qa-engineer-at-adani-industry-cloud-4494330852"}, "CIRCOR International, Inc.": {"city": "Ahmedabad", "logo": "CI", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/quality-engineer-at-circor-international-inc-4496318117", "website": "https://in.linkedin.com/jobs/view/quality-engineer-at-circor-international-inc-4496318117"}, "Gohil Technologies Pvt Ltd": {"city": "Vadodara", "logo": "GO", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/software-engineer-c%2B%2B-pyqt-qt-vc%2B%2B-at-gohil-technologies-pvt-ltd-4501398716", "website": "https://in.linkedin.com/jobs/view/software-engineer-c%2B%2B-pyqt-qt-vc%2B%2B-at-gohil-technologies-pvt-ltd-4501398716"}, "MRI Software": {"city": "Vadodara", "logo": "MR", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/software-engineer-iii-net-core-angular-at-mri-software-4497139030", "website": "https://in.linkedin.com/jobs/view/software-engineer-iii-net-core-angular-at-mri-software-4497139030"}, "Larsen & Toubro": {"city": "Vadodara", "logo": "LA", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/application-developer-at-larsen-toubro-4502770202", "website": "https://in.linkedin.com/jobs/view/application-developer-at-larsen-toubro-4502770202"}, "Mastercard": {"city": "Vadodara", "logo": "MA", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/senior-software-engineer-2-at-mastercard-4500758255", "website": "https://in.linkedin.com/jobs/view/senior-software-engineer-2-at-mastercard-4500758255"}, "Fluor Corporation": {"city": "Vadodara", "logo": "FL", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/full-stack-developer-angular-ui-at-fluor-corporation-4500427052", "website": "https://in.linkedin.com/jobs/view/full-stack-developer-angular-ui-at-fluor-corporation-4500427052"}, "Xylem": {"city": "Vadodara", "logo": "XY", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/senior-net-enterprise-software-developer-at-xylem-4483711954", "website": "https://in.linkedin.com/jobs/view/senior-net-enterprise-software-developer-at-xylem-4483711954"}, "True Tech Professionals": {"city": "Vadodara", "logo": "TR", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-true-tech-professionals-4499824488", "website": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-true-tech-professionals-4499824488"}, "AERZEN India": {"city": "Vadodara", "logo": "AE", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/sap-abap-consultant-developer-at-aerzen-india-4499836409", "website": "https://in.linkedin.com/jobs/view/sap-abap-consultant-developer-at-aerzen-india-4499836409"}, "NielsenIQ": {"city": "Vadodara", "logo": "NI", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/lead-data-scientist-at-nielseniq-4454494192", "website": "https://in.linkedin.com/jobs/view/lead-data-scientist-at-nielseniq-4454494192"}, "Centum Technologies": {"city": "Vadodara", "logo": "CE", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/infrastructure-developer-%E2%80%93-automation-devsecops-platform-engineering-at-centum-technologies-4500711766", "website": "https://in.linkedin.com/jobs/view/infrastructure-developer-%E2%80%93-automation-devsecops-platform-engineering-at-centum-technologies-4500711766"}, "Accelleron": {"city": "Vadodara", "logo": "AC", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/data-engineer-microsoft-fabric-at-accelleron-4497271947", "website": "https://in.linkedin.com/jobs/view/data-engineer-microsoft-fabric-at-accelleron-4497271947"}, "Linde Engineering": {"city": "Vadodara", "logo": "LI", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/data-engineer-i-plant-data-management-at-linde-engineering-4484030546", "website": "https://in.linkedin.com/jobs/view/data-engineer-i-plant-data-management-at-linde-engineering-4484030546"}, "Numerator": {"city": "Vadodara", "logo": "NU", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/qa-engineer-2-mobile-apps-at-numerator-4490044627", "website": "https://in.linkedin.com/jobs/view/qa-engineer-2-mobile-apps-at-numerator-4490044627"}, "ARCHER Transnational Systems Pvt. Ltd.": {"city": "Vadodara", "logo": "AR", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/quality-assurance-tester-at-archer-transnational-systems-pvt-ltd-4499995560", "website": "https://in.linkedin.com/jobs/view/quality-assurance-tester-at-archer-transnational-systems-pvt-ltd-4499995560"}, "Press Stamping Industries": {"city": "Vadodara", "logo": "PR", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/quality-engineer-at-press-stamping-industries-4492126936", "website": "https://in.linkedin.com/jobs/view/quality-engineer-at-press-stamping-industries-4492126936"}, "Tushar Trans Equipment Pvt. Ltd.": {"city": "Vadodara", "logo": "TU", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/qc-engineer-at-tushar-trans-equipment-pvt-ltd-4495699770", "website": "https://in.linkedin.com/jobs/view/qc-engineer-at-tushar-trans-equipment-pvt-ltd-4495699770"}, "Capco": {"city": "Vadodara", "logo": "CA", "color": "#38bdf8", "careers": "https://in.linkedin.com/jobs/view/java-sdet-capco-vadodara-at-capco-4495008112", "website": "https://in.linkedin.com/jobs/view/java-sdet-capco-vadodara-at-capco-4495008112"}}, "jobs": [{"id": "J2001", "title": "Senior Python Developer (Django)", "company": "Simform", "city": "Ahmedabad", "salary": "₹8–14 LPA", "experience": "experienced", "level": "3-6 yrs", "skills": ["Python", "Django", "REST API", "AWS", "PostgreSQL"], "summary": "Design and build scalable Django services for US-based SaaS clients. Own features end-to-end from schema design to deployment on AWS.", "postedMinutesAgo": 3, "applyUrl": "https://www.simform.com/careers/"}, {"id": "J2002", "title": "AI/ML Engineer (LLMs)", "company": "Simform", "city": "Ahmedabad", "salary": "₹10–18 LPA", "experience": "experienced", "level": "3-6 yrs", "skills": ["Python", "Machine Learning", "LLM", "PyTorch", "AWS"], "summary": "Join the GenAI practice — build LLM-powered assistants, RAG pipelines and ML models for enterprise clients.", "postedMinutesAgo": 45, "applyUrl": "https://www.simform.com/careers/"}, {"id": "J2003", "title": "DevOps Engineer (AWS)", "company": "Simform", "city": "Ahmedabad", "salary": "₹8–13 LPA", "experience": "experienced", "level": "3-6 yrs", "skills": ["DevOps", "AWS", "Terraform", "Docker", "Kubernetes"], "summary": "Manage cloud infrastructure for client products — Terraform IaC, EKS clusters and GitOps CI/CD pipelines.", "postedMinutesAgo": 300, "applyUrl": "https://www.simform.com/careers/"}, {"id": "J2004", "title": "Senior .NET Developer", "company": "TatvaSoft", "city": "Ahmedabad", "salary": "₹6–12 LPA", "experience": "experienced", "level": "4-8 yrs", "skills": [".NET", "C#", "ASP.NET Core", "Azure", "SQL Server"], "summary": "Enterprise web applications on the Microsoft stack for international clients. Azure cloud deployment experience preferred.", "postedMinutesAgo": 12, "applyUrl": "https://www.tatvasoft.com/career"}, {"id": "J2005", "title": "Business Analyst", "company": "TatvaSoft", "city": "Ahmedabad", "salary": "₹5–9 LPA", "experience": "experienced", "level": "3-6 yrs", "skills": ["Business Analyst", "SQL", "Jira", "Agile", "Documentation"], "summary": "Gather client requirements for custom software projects and translate them into user stories, wireframes and API specs.", "postedMinutesAgo": 1500, "applyUrl": "https://www.tatvasoft.com/career"}, {"id": "J2006", "title": "React.js Developer", "company": "Radixweb", "city": "Ahmedabad", "salary": "₹5–9 LPA", "experience": "experienced", "level": "2-5 yrs", "skills": ["React", "Redux", "JavaScript", "TypeScript", "CSS3"], "summary": "Build responsive React interfaces for product engineering projects. Component architecture and state management with Redux Toolkit.", "postedMinutesAgo": 25, "applyUrl": "https://radixweb.com/careers"}, {"id": "J2007", "title": "QA Automation Engineer", "company": "Radixweb", "city": "Ahmedabad", "salary": "₹4.5–8 LPA", "experience": "experienced", "level": "2-5 yrs", "skills": ["QA", "Selenium", "Java", "TestNG", "CI/CD"], "summary": "Automated regression suites for enterprise clients. Framework design from scratch using Selenium, Java and Jenkins.", "postedMinutesAgo": 360, "applyUrl": "https://radixweb.com/careers"}, {"id": "J2008", "title": "Embedded Software Engineer (C/C++)", "company": "eInfochips", "city": "Ahmedabad", "salary": "₹6–11 LPA", "experience": "experienced", "level": "3-7 yrs", "skills": ["Embedded", "C", "C++", "Linux", "Device Drivers"], "summary": "Product engineering for IoT and edge devices — board bring-up, device drivers and embedded Linux at our Ahmedabad HQ.", "postedMinutesAgo": 35, "applyUrl": "https://careers.smartrecruiters.com/EInfochips1"}, {"id": "J2009", "title": "Data Scientist", "company": "eInfochips", "city": "Ahmedabad", "salary": "₹9–15 LPA", "experience": "experienced", "level": "3-6 yrs", "skills": ["Data", "Python", "Machine Learning", "SQL", "Statistics"], "summary": "Build predictive models and analytics solutions for semiconductor and IoT clients. Strong statistics and Python required.", "postedMinutesAgo": 480, "applyUrl": "https://careers.smartrecruiters.com/EInfochips1"}, {"id": "J2010", "title": "PHP Developer (Laravel)", "company": "Hidden Brains", "city": "Ahmedabad", "salary": "₹3.5–6 LPA", "experience": "experienced", "level": "1-4 yrs", "skills": ["PHP", "Laravel", "MySQL", "jQuery", "REST API"], "summary": "Custom web portals and CRM systems in Laravel for international clients. CodeIgniter projects also in scope.", "postedMinutesAgo": 55, "applyUrl": "https://www.hiddenbrains.com/careers.html"}, {"id": "J2011", "title": "Flutter Developer", "company": "Hidden Brains", "city": "Ahmedabad", "salary": "₹4–8 LPA", "experience": "experienced", "level": "2-4 yrs", "skills": ["Flutter", "Dart", "Firebase", "REST API", "Mobile"], "summary": "Cross-platform mobile apps for global clients. Publish to Play Store & App Store and own app performance end-to-end.", "postedMinutesAgo": 2900, "applyUrl": "https://www.hiddenbrains.com/careers.html"}, {"id": "J2012", "title": "Node.js Backend Developer", "company": "IndiaNIC", "city": "Ahmedabad", "salary": "₹6–10 LPA", "experience": "experienced", "level": "3-6 yrs", "skills": ["Node.js", "Express", "MongoDB", "Redis", "Microservices"], "summary": "High-throughput REST services for e-commerce and healthcare clients. Node + MongoDB core, Redis caching, Docker deploy.", "postedMinutesAgo": 70, "applyUrl": "https://www.indianic.com/careers"}, {"id": "J2013", "title": "Android Developer (Kotlin)", "company": "IndiaNIC", "city": "Ahmedabad", "salary": "₹5–9 LPA", "experience": "experienced", "level": "2-5 yrs", "skills": ["Android", "Kotlin", "Jetpack Compose", "REST API", "Mobile"], "summary": "Native Android apps with modern Jetpack stack for US and UK clients. Play Store publishing experience essential.", "postedMinutesAgo": 4300, "applyUrl": "https://www.indianic.com/careers"}, {"id": "J2014", "title": "Fresher — Software Engineer (2026 Batch)", "company": "ManekTech", "city": "Ahmedabad", "salary": "₹3–4.5 LPA", "experience": "fresher", "level": "0-1 yrs", "skills": ["Java", "Python", "SQL", "OOPs", "Fresher"], "summary": "Graduate trainee program across web and mobile stacks. Six months rotational training, then project allocation by aptitude.", "postedMinutesAgo": 15, "applyUrl": "https://www.manektech.com/career/"}, {"id": "J2015", "title": "Flutter Mobile Developer", "company": "OpenXcell", "city": "Ahmedabad", "salary": "₹4–8 LPA", "experience": "experienced", "level": "2-4 yrs", "skills": ["Flutter", "Dart", "Firebase", "REST API", "Mobile"], "summary": "Cross-platform mobile apps for international clients. Own the full cycle from UI implementation to store release.", "postedMinutesAgo": 22, "applyUrl": "https://www.openxcell.com/company/career-and-culture"}, {"id": "J2016", "title": "UI/UX Designer", "company": "OpenXcell", "city": "Ahmedabad", "salary": "₹4.5–8 LPA", "experience": "experienced", "level": "2-5 yrs", "skills": ["UI/UX", "Figma", "Design Systems", "Prototyping", "User Research"], "summary": "End-to-end product design for client apps — research, wireframes, high-fidelity UI and reusable design systems.", "postedMinutesAgo": 1500, "applyUrl": "https://www.openxcell.com/company/career-and-culture"}, {"id": "J2017", "title": "Blockchain Developer (Ethereum / Solidity)", "company": "SoluLab", "city": "Ahmedabad", "salary": "₹9–16 LPA", "experience": "experienced", "level": "3-6 yrs", "skills": ["Blockchain", "Solidity", "Web3.js", "Ethereum", "Node.js"], "summary": "Develop smart contracts and dApps for fintech and DeFi clients. Security audits and gas optimization included in scope.", "postedMinutesAgo": 40, "applyUrl": "https://www.solulab.com/career/"}, {"id": "J2018", "title": "React Native Developer", "company": "Vrinsoft", "city": "Ahmedabad", "salary": "₹4.5–8 LPA", "experience": "experienced", "level": "2-4 yrs", "skills": ["React Native", "JavaScript", "Redux", "iOS", "Android"], "summary": "Cross-platform mobile development for app-store clients. Live app portfolio and Redux state management required.", "postedMinutesAgo": 95, "applyUrl": "https://www.vrinsofts.com/career.html"}, {"id": "J2019", "title": "Business Development Manager — IT Services", "company": "Sapphire Software Solutions", "city": "Ahmedabad", "salary": "₹6–12 LPA + incentives", "experience": "experienced", "level": "5-10 yrs", "skills": ["B2B Sales", "CRM", "US Market", "Lead Generation", "SaaS"], "summary": "Own the US and UK sales pipeline for custom software services. Night-shift allowance and quarterly incentives.", "postedMinutesAgo": 280, "applyUrl": "https://www.sapphiresolutions.net/careers"}, {"id": "J2020", "title": "Data Analyst (Power BI)", "company": "TechMayntra", "city": "Ahmedabad", "salary": "₹4.5–7 LPA", "experience": "experienced", "level": "2-4 yrs", "skills": ["Data", "Power BI", "SQL", "Excel", "DAX"], "summary": "Build dashboards and reports for retail and healthcare clients. Strong SQL and data-modelling skills required.", "postedMinutesAgo": 90, "applyUrl": "https://techmayntra.com/careers/"}, {"id": "J2021", "title": "Angular Developer", "company": "Ahex Technologies", "city": "Ahmedabad", "salary": "₹4–7 LPA", "experience": "experienced", "level": "1-4 yrs", "skills": ["Angular", "TypeScript", "RxJS", "Material UI", "REST API"], "summary": "Enterprise dashboards in Angular 17+. Component architecture and state management with NgRx.", "postedMinutesAgo": 600, "applyUrl": "https://www.ahex.co/careers"}, {"id": "J2022", "title": "WordPress Developer", "company": "iFlair", "city": "Ahmedabad", "salary": "₹3–5 LPA", "experience": "experienced", "level": "1-3 yrs", "skills": ["WordPress", "Elementor", "PHP", "WooCommerce", "SEO"], "summary": "Theme development, plugin customization and WooCommerce stores for international clients.", "postedMinutesAgo": 1020, "applyUrl": "https://www.iflair.com/career/"}, {"id": "J2023", "title": "QA Automation Engineer (Selenium)", "company": "SPEC INDIA", "city": "Ahmedabad", "salary": "₹5–8 LPA", "experience": "experienced", "level": "2-5 yrs", "skills": ["QA", "Selenium", "Java", "TestNG", "API Testing"], "summary": "Automated regression suites for enterprise clients. Framework design from scratch using Selenium and Java.", "postedMinutesAgo": 140, "applyUrl": "https://www.spec-india.com/current-opening"}, {"id": "J2024", "title": "UI/UX Designer", "company": "7Span", "city": "Ahmedabad", "salary": "₹4.5–8 LPA", "experience": "experienced", "level": "2-5 yrs", "skills": ["UI/UX", "Figma", "Webflow", "Design Systems", "User Research"], "summary": "Design websites and web apps for global brands — research, wireframes, high-fidelity UI and design systems.", "postedMinutesAgo": 390, "applyUrl": "https://7span.com/careers"}, {"id": "J2025", "title": "React.js Frontend Developer", "company": "Rishabh Software", "city": "Vadodara", "salary": "₹5–9 LPA", "experience": "experienced", "level": "2-5 yrs", "skills": ["React", "Redux", "JavaScript", "TypeScript", "CSS3"], "summary": "Build responsive React interfaces for enterprise web apps. Work with design and backend teams at our Vadodara HQ.", "postedMinutesAgo": 9, "applyUrl": "https://www.rishabhsoft.com/careers"}, {"id": "J2026", "title": "Azure Cloud Engineer", "company": "Rishabh Software", "city": "Vadodara", "salary": "₹8–14 LPA", "experience": "experienced", "level": "3-7 yrs", "skills": ["Azure", "DevOps", "PowerShell", "ARM Templates", "CI/CD"], "summary": "Design and operate Azure landing zones for enterprise clients. IaC with ARM/Bicep and Azure DevOps pipelines.", "postedMinutesAgo": 420, "applyUrl": "https://www.rishabhsoft.com/careers"}, {"id": "J2027", "title": "Embedded Software Engineer — Automotive", "company": "L&T Technology Services", "city": "Vadodara", "salary": "₹6–11 LPA", "experience": "experienced", "level": "3-7 yrs", "skills": ["Embedded", "C", "C++", "AUTOSAR", "CAN"], "summary": "Automotive-grade embedded systems at our Vadodara engineering centre. AUTOSAR and CAN protocol experience essential.", "postedMinutesAgo": 52, "applyUrl": "https://www.ltts.com/careers"}, {"id": "J2028", "title": ".NET Full Stack Developer", "company": "Novumlogic", "city": "Vadodara", "salary": "₹5–9 LPA", "experience": "experienced", "level": "2-5 yrs", "skills": [".NET", "C#", "ASP.NET Core", "Angular", "SQL Server"], "summary": "Enterprise web applications on the Microsoft stack. Microservices migration project for a US logistics client.", "postedMinutesAgo": 68, "applyUrl": "https://novumlogic.com/"}, {"id": "J2029", "title": "Fresher — Web Developer Intern (Stipend)", "company": "Pavans Group", "city": "Vadodara", "salary": "₹15–25k /month", "experience": "fresher", "level": "0-1 yrs", "skills": ["HTML", "CSS", "JavaScript", "WordPress", "PHP", "Fresher"], "summary": "Six-month paid internship leading to a full-time role. Work on live client websites from week one.", "postedMinutesAgo": 170, "applyUrl": "https://pavansgroup.com/careers"}, {"id": "J2030", "title": "DevOps Engineer (AWS)", "company": "Atyantik Technologies", "city": "Vadodara", "salary": "₹8–13 LPA", "experience": "experienced", "level": "3-6 yrs", "skills": ["DevOps", "AWS", "Terraform", "Docker", "Kubernetes"], "summary": "Manage cloud infrastructure for 20+ client products. Terraform IaC, EKS clusters and GitOps pipelines.", "postedMinutesAgo": 480, "applyUrl": "https://atyantik.com/careers"}, {"id": "J2031", "title": "Business Analyst — Fintech", "company": "Collonmade", "city": "Vadodara", "salary": "₹6–10 LPA", "experience": "experienced", "level": "3-6 yrs", "skills": ["Business Analyst", "Fintech", "SQL", "Jira", "Agile"], "summary": "Gather requirements for digital banking products and translate them into user stories and API specs.", "postedMinutesAgo": 1800, "applyUrl": "https://collonmade.com/careers"}, {"id": "J2032", "title": "Junior React.js Developer", "company": "Radixweb", "city": "Ahmedabad", "salary": "₹4–6 LPA", "experience": "fresher", "level": "0-2 yrs", "skills": ["React", "JavaScript", "HTML", "CSS", "Fresher"], "summary": "Entry-level React role with mentored onboarding — build UI components for live client projects under senior guidance.", "postedMinutesAgo": 0, "applyUrl": "https://radixweb.com/careers", "postDelayMinutes": 2}, {"id": "L01101210", "title": "Data Systems Software Engineer 2", "company": "Oracle", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Data"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/data-systems-software-engineer-2-at-oracle-4501101210", "postedIso": "2026-12-16", "source": "linkedin", "liUrn": "4501101210", "active": true}, {"id": "L99556428", "title": "Senior .NET Core Developer", "company": "Tata Electronics", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": [".NET"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/senior-net-core-developer-at-tata-electronics-4499556428", "postedIso": "2026-12-12", "source": "linkedin", "liUrn": "4499556428", "active": true}, {"id": "L01103137", "title": "Software Developer 3", "company": "Oracle", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["IT"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/software-developer-3-at-oracle-4501103137", "postedIso": "2026-12-16", "source": "linkedin", "liUrn": "4501103137", "active": true}, {"id": "L92295117", "title": "Dotnet Developer", "company": "Prudent Corporate Advisory Services Ltd.", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["IT"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/dotnet-developer-at-prudent-corporate-advisory-services-ltd-4492295117", "postedIso": "2026-11-19", "source": "linkedin", "liUrn": "4492295117", "active": true}, {"id": "L96922944", "title": "Senior Full-Stack Engineer – (React / TypeScript / Python / Snowflake)", "company": "Trading Technologies", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": ["React", "Python"], "summary": "Live posting synced from LinkedIn — Greater Ahmedabad Area. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-%E2%80%93-react-typescript-python-snowflake-at-trading-technologies-4496922944", "postedIso": "2026-12-02", "source": "linkedin", "liUrn": "4496922944", "active": true}, {"id": "L01645403", "title": "Sr. .Net Developer | 5+ years | Immediate Joiner | Ahmedabad", "company": "Infilon Technologies Pvt ltd", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": [".NET"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/sr-net-developer-5%2B-years-immediate-joiner-ahmedabad-at-infilon-technologies-pvt-ltd-4501645403", "postedIso": "2026-12-17", "source": "linkedin", "liUrn": "4501645403", "active": true}, {"id": "L96834985", "title": "Senior Full-Stack Engineer – (React / TypeScript / Python / Snowflake)", "company": "Neurensic", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": ["React", "Python"], "summary": "Live posting synced from LinkedIn — Greater Ahmedabad Area. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-%E2%80%93-react-typescript-python-snowflake-at-neurensic-4496834985", "postedIso": "2026-12-08", "source": "linkedin", "liUrn": "4496834985", "active": true}, {"id": "L97607584", "title": "Senior Software Engineer- .Net+Angular", "company": "Azilen Technologies", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": ["Angular", ".NET"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/senior-software-engineer-net%2Bangular-at-azilen-technologies-4497607584", "postedIso": "2026-12-02", "source": "linkedin", "liUrn": "4497607584", "active": true}, {"id": "L88710018", "title": "Software Developer [Python + PostgreSQL]", "company": "Ishan Technologies", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Python"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/software-developer-python-%2B-postgresql-at-ishan-technologies-4488710018", "postedIso": "2026-11-25", "source": "linkedin", "liUrn": "4488710018", "active": true}, {"id": "L93431297", "title": "ASP.NET MVC/Core Developer", "company": "PRISHUSOFT", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": [".NET"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/asp-net-mvc-core-developer-at-prishusoft-4493431297", "postedIso": "2026-11-25", "source": "linkedin", "liUrn": "4493431297", "active": true}, {"id": "L01433527", "title": "Senior Python Developer", "company": "unreconciled", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": ["Python"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/senior-python-developer-at-unreconciled-4501433527", "postedIso": "2026-12-15", "source": "linkedin", "liUrn": "4501433527", "active": true}, {"id": "L00855815", "title": "AI ML Python Developer", "company": "Arrow Electronics", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Python", "AI"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/ai-ml-python-developer-at-arrow-electronics-4500855815", "postedIso": "2026-12-10", "source": "linkedin", "liUrn": "4500855815", "active": true}, {"id": "L96945206", "title": "Senior AI Engineer – TCA Teammate", "company": "Trading Technologies", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": ["AI"], "summary": "Live posting synced from LinkedIn — Greater Ahmedabad Area. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/senior-ai-engineer-%E2%80%93-tca-teammate-at-trading-technologies-4496945206", "postedIso": "2026-12-02", "source": "linkedin", "liUrn": "4496945206", "active": true}, {"id": "L96930739", "title": "Senior Platform Engineer (AWS/Python/Snowflake)", "company": "Trading Technologies", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": ["Python", "AWS"], "summary": "Live posting synced from LinkedIn — Greater Ahmedabad Area. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/senior-platform-engineer-aws-python-snowflake-at-trading-technologies-4496930739", "postedIso": "2026-12-02", "source": "linkedin", "liUrn": "4496930739", "active": true}, {"id": "L96855021", "title": "Senior Platform Engineer (AWS/Python/Snowflake)", "company": "Neurensic", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": ["Python", "AWS"], "summary": "Live posting synced from LinkedIn — Greater Ahmedabad Area. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/senior-platform-engineer-aws-python-snowflake-at-neurensic-4496855021", "postedIso": "2026-12-08", "source": "linkedin", "liUrn": "4496855021", "active": true}, {"id": "L89445611", "title": "Web Developer", "company": "Accenture in India", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["IT"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/web-developer-at-accenture-in-india-4489445611", "postedIso": "2026-12-01", "source": "linkedin", "liUrn": "4489445611", "active": true}, {"id": "L82849314", "title": "Artificial Intelligence Engineer", "company": "Simform", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["IT"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/artificial-intelligence-engineer-at-simform-4482849314", "postedIso": "2026-12-11", "source": "linkedin", "liUrn": "4482849314", "active": true}, {"id": "L97602693", "title": "Technical Lead- ROR/Python", "company": "Azilen Technologies", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": ["Python"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/technical-lead-ror-python-at-azilen-technologies-4497602693", "postedIso": "2026-12-02", "source": "linkedin", "liUrn": "4497602693", "active": true}, {"id": "L98650227", "title": "Senior AI Engineer – TCA Teammate", "company": "RCM-X", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": ["AI"], "summary": "Live posting synced from LinkedIn — Greater Ahmedabad Area. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/senior-ai-engineer-%E2%80%93-tca-teammate-at-rcm-x-4498650227", "postedIso": "2026-12-07", "source": "linkedin", "liUrn": "4498650227", "active": true}, {"id": "L97973755", "title": "Data Engineer", "company": "atQor", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Data"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/data-engineer-at-atqor-4497973755", "postedIso": "2026-12-09", "source": "linkedin", "liUrn": "4497973755", "active": true}, {"id": "L29777179", "title": "AI / BI Data Engineer (Offshore)", "company": "Milacron", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Data", "AI"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/ai-bi-data-engineer-offshore-at-milacron-4429777179", "postedIso": "2026-12-06", "source": "linkedin", "liUrn": "4429777179", "active": true}, {"id": "L03052353", "title": "Sr. Data Engineer", "company": "Simform", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": ["Data"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/sr-data-engineer-at-simform-4503052353", "postedIso": "2026-12-16", "source": "linkedin", "liUrn": "4503052353", "active": true}, {"id": "L48314624", "title": "Sr Data and AI specialist", "company": "Adani Ports and SEZ", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": ["Data", "AI"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/sr-data-and-ai-specialist-at-adani-ports-and-sez-4448314624", "postedIso": "2026-12-09", "source": "linkedin", "liUrn": "4448314624", "active": true}, {"id": "L94247275", "title": "Data Analyst", "company": "Maxrotth Foods LTD", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Data"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/data-analyst-at-maxrotth-foods-ltd-4494247275", "postedIso": "2026-11-28", "source": "linkedin", "liUrn": "4494247275", "active": true}, {"id": "L94108429", "title": "Data Engineer [Immediate Joining Needed]", "company": "Solvative", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Data"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/data-engineer-immediate-joining-needed-at-solvative-4494108429", "postedIso": "2026-11-24", "source": "linkedin", "liUrn": "4494108429", "active": true}, {"id": "L95239051", "title": "Simform Solutions - Snowflake Data Engineer", "company": "Simform", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Data"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/simform-solutions-snowflake-data-engineer-at-simform-4495239051", "postedIso": "2026-11-26", "source": "linkedin", "liUrn": "4495239051", "active": true}, {"id": "L99312676", "title": "Palantir Foundry Data Engineer / Developer", "company": "Zorba AI", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Data"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/palantir-foundry-data-engineer-developer-at-zorba-ai-4499312676", "postedIso": "2026-12-09", "source": "linkedin", "liUrn": "4499312676", "active": true}, {"id": "L94789394", "title": "Data Scientist III", "company": "Rekruton Global IT Services", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Data"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/data-scientist-iii-at-rekruton-global-it-services-4494789394", "postedIso": "2026-11-25", "source": "linkedin", "liUrn": "4494789394", "active": true}, {"id": "L90808894", "title": "Data Scientist Executive", "company": "GSTSahay", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Data"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/data-scientist-executive-at-gstsahay-4490808894", "postedIso": "2026-11-17", "source": "linkedin", "liUrn": "4490808894", "active": true}, {"id": "L95147494", "title": "QA Analyst", "company": "Webito", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["QA", "Qa"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/qa-analyst-at-webito-4495147494", "postedIso": "2026-12-02", "source": "linkedin", "liUrn": "4495147494", "active": true}, {"id": "L98686850", "title": "QA Automation Engineer - Playwright & TypeScript", "company": "Script Assist", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["QA", "Qa"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/qa-automation-engineer-playwright-typescript-at-script-assist-4498686850", "postedIso": "2026-12-08", "source": "linkedin", "liUrn": "4498686850", "active": true}, {"id": "L98691512", "title": "Senior QA Automation Engineer – Playwright & TypeScript", "company": "Script Assist", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": ["QA", "Qa"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/senior-qa-automation-engineer-%E2%80%93-playwright-typescript-at-script-assist-4498691512", "postedIso": "2026-12-08", "source": "linkedin", "liUrn": "4498691512", "active": true}, {"id": "L02115561", "title": "Quality Assurance Analyst", "company": "TIGI HR", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Qa"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/quality-assurance-analyst-at-tigi-hr-4502115561", "postedIso": "2026-12-16", "source": "linkedin", "liUrn": "4502115561", "active": true}, {"id": "L96936228", "title": "Staff Quality Assurance Engineer", "company": "Conga", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": ["Qa"], "summary": "Live posting synced from LinkedIn — Greater Ahmedabad Area. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/staff-quality-assurance-engineer-at-conga-4496936228", "postedIso": "2026-12-02", "source": "linkedin", "liUrn": "4496936228", "active": true}, {"id": "L91147555", "title": "Quality Assurance Engineer", "company": "Kanerika Inc", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Qa"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/quality-assurance-engineer-at-kanerika-inc-4491147555", "postedIso": "2026-11-17", "source": "linkedin", "liUrn": "4491147555", "active": true}, {"id": "L94330852", "title": "QA Engineer", "company": "Adani Industry Cloud", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["QA", "Qa"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/qa-engineer-at-adani-industry-cloud-4494330852", "postedIso": "2026-11-24", "source": "linkedin", "liUrn": "4494330852", "active": true}, {"id": "L96318117", "title": "Quality Engineer", "company": "CIRCOR International, Inc.", "city": "Ahmedabad", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Qa"], "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/quality-engineer-at-circor-international-inc-4496318117", "postedIso": "2026-11-30", "source": "linkedin", "liUrn": "4496318117", "active": true}, {"id": "L01398716", "title": "Software engineer (C++, pyqt, Qt, VC++)", "company": "Gohil Technologies Pvt Ltd", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["IT"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-c%2B%2B-pyqt-qt-vc%2B%2B-at-gohil-technologies-pvt-ltd-4501398716", "postedIso": "2026-12-11", "source": "linkedin", "liUrn": "4501398716", "active": true}, {"id": "L97139030", "title": "Software Engineer III - .Net Core & Angular", "company": "MRI Software", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Angular", ".NET"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-iii-net-core-angular-at-mri-software-4497139030", "postedIso": "2026-12-03", "source": "linkedin", "liUrn": "4497139030", "active": true}, {"id": "L02770202", "title": "Application Developer", "company": "Larsen & Toubro", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["IT"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/application-developer-at-larsen-toubro-4502770202", "postedIso": "2026-12-15", "source": "linkedin", "liUrn": "4502770202", "active": true}, {"id": "L00758255", "title": "Senior Software Engineer-2", "company": "Mastercard", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": ["IT"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/senior-software-engineer-2-at-mastercard-4500758255", "postedIso": "2026-12-15", "source": "linkedin", "liUrn": "4500758255", "active": true}, {"id": "L00427052", "title": "Full Stack Developer Angular UI", "company": "Fluor Corporation", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Angular", "Full Stack"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/full-stack-developer-angular-ui-at-fluor-corporation-4500427052", "postedIso": "2026-12-09", "source": "linkedin", "liUrn": "4500427052", "active": true}, {"id": "L83711954", "title": "Senior .NET Enterprise Software Developer", "company": "Xylem", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": [".NET"], "summary": "Live posting synced from LinkedIn — Greater Vadodara Area. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/senior-net-enterprise-software-developer-at-xylem-4483711954", "postedIso": "2026-12-08", "source": "linkedin", "liUrn": "4483711954", "active": true}, {"id": "L04570938", "title": "Software Engineer (Dotnet, Angular/React)", "company": "MRI Software", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["React", "Angular"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-dotnet-angular-react-at-mri-software-4404570938", "postedIso": "2026-12-04", "source": "linkedin", "liUrn": "4404570938", "active": true}, {"id": "L02648905", "title": "AI Full Stack Engineer", "company": "Xylem", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Full Stack", "AI"], "summary": "Live posting synced from LinkedIn — Greater Vadodara Area. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/ai-full-stack-engineer-at-xylem-4502648905", "postedIso": "2026-12-15", "source": "linkedin", "liUrn": "4502648905", "active": true}, {"id": "L99824488", "title": "Full Stack Engineer", "company": "True Tech Professionals", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Full Stack"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-true-tech-professionals-4499824488", "postedIso": "2026-12-08", "source": "linkedin", "liUrn": "4499824488", "active": true}, {"id": "L99836409", "title": "SAP ABAP Consultant/Developer", "company": "AERZEN India", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["IT"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/sap-abap-consultant-developer-at-aerzen-india-4499836409", "postedIso": "2026-12-08", "source": "linkedin", "liUrn": "4499836409", "active": true}, {"id": "L54494192", "title": "Lead Data Scientist", "company": "NielsenIQ", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": ["Data"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/lead-data-scientist-at-nielseniq-4454494192", "postedIso": "2026-12-03", "source": "linkedin", "liUrn": "4454494192", "active": true}, {"id": "L00711766", "title": "Infrastructure Developer – Automation, DevSecOps & Platform Engineering", "company": "Centum Technologies", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["IT"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/infrastructure-developer-%E2%80%93-automation-devsecops-platform-engineering-at-centum-technologies-4500711766", "postedIso": "2026-12-15", "source": "linkedin", "liUrn": "4500711766", "active": true}, {"id": "L75589412", "title": "AI Software Engineer III", "company": "MRI Software", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["AI"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/ai-software-engineer-iii-at-mri-software-4475589412", "postedIso": "2026-12-15", "source": "linkedin", "liUrn": "4475589412", "active": true}, {"id": "L25379179", "title": "Sr. Manager - Data Science", "company": "NielsenIQ", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "5-10 yrs", "skills": ["Data"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/sr-manager-data-science-at-nielseniq-4325379179", "postedIso": "2026-12-04", "source": "linkedin", "liUrn": "4325379179", "active": true}, {"id": "L97271947", "title": "Data Engineer (Microsoft Fabric)", "company": "Accelleron", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Data"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/data-engineer-microsoft-fabric-at-accelleron-4497271947", "postedIso": "2026-12-02", "source": "linkedin", "liUrn": "4497271947", "active": true}, {"id": "L02660643", "title": "Forward Deployed Full Stack Engineer", "company": "Xylem", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Full Stack"], "summary": "Live posting synced from LinkedIn — Greater Vadodara Area. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/forward-deployed-full-stack-engineer-at-xylem-4502660643", "postedIso": "2026-12-15", "source": "linkedin", "liUrn": "4502660643", "active": true}, {"id": "L84030546", "title": "Data Engineer I-Plant Data Management", "company": "Linde Engineering", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Data"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/data-engineer-i-plant-data-management-at-linde-engineering-4484030546", "postedIso": "2026-12-10", "source": "linkedin", "liUrn": "4484030546", "active": true}, {"id": "L90044627", "title": "QA Engineer 2 - Mobile Apps", "company": "Numerator", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["QA", "Qa"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/qa-engineer-2-mobile-apps-at-numerator-4490044627", "postedIso": "2026-12-03", "source": "linkedin", "liUrn": "4490044627", "active": true}, {"id": "L99995560", "title": "Quality Assurance Tester", "company": "ARCHER Transnational Systems Pvt. Ltd.", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Qa"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/quality-assurance-tester-at-archer-transnational-systems-pvt-ltd-4499995560", "postedIso": "2026-12-14", "source": "linkedin", "liUrn": "4499995560", "active": true}, {"id": "L62814209", "title": "Test Engineer", "company": "Xylem", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Qa"], "summary": "Live posting synced from LinkedIn — Greater Vadodara Area. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/test-engineer-at-xylem-4462814209", "postedIso": "2026-11-28", "source": "linkedin", "liUrn": "4462814209", "active": true}, {"id": "L92126936", "title": "Quality Engineer", "company": "Press Stamping Industries", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Qa"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/quality-engineer-at-press-stamping-industries-4492126936", "postedIso": "2026-11-19", "source": "linkedin", "liUrn": "4492126936", "active": true}, {"id": "L95699770", "title": "QC Engineer", "company": "Tushar Trans Equipment Pvt. Ltd.", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Qa"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/qc-engineer-at-tushar-trans-equipment-pvt-ltd-4495699770", "postedIso": "2026-11-30", "source": "linkedin", "liUrn": "4495699770", "active": true}, {"id": "L95008112", "title": "Java SDET - Capco - Vadodara", "company": "Capco", "city": "Vadodara", "salary": "", "experience": "experienced", "level": "1-5 yrs", "skills": ["Java", "Qa"], "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.", "applyUrl": "https://in.linkedin.com/jobs/view/java-sdet-capco-vadodara-at-capco-4495008112", "postedIso": "2026-11-26", "source": "linkedin", "liUrn": "4495008112", "active": true}], "lastSynced": "2026-12-17 05:55 UTC"};
+</script>
+<script>
+/* ============================================================
+   GTechJobs — app.js
+   Real-time IT job portal for Ahmedabad & Vadodara
+   Data: jobs.json (fetched at load; localStorage cache fallback)
+   ============================================================ */
+"use strict";
+
+/* ---------- tiny DOM helpers ---------- */
+const $  = (s, r) => (r || document).querySelector(s);
+const $$ = (s, r) => [...(r || document).querySelectorAll(s)];
+const esc = s => String(s ?? "").replace(/[&<>"']/g,
+  m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+
+const MIN = 60000, HOUR = 3600000, DAY = 86400000;
+
+/* ---------- state ---------- */
+let COMPANIES = {};   // name -> {city, logo, color, careers, website}
+let jobs = [];        // active job objects
+let savedIds  = JSON.parse(localStorage.getItem("gtj_saved")  || "[]");
+let alerts    = JSON.parse(localStorage.getItem("gtj_alerts")  || "[]");
+let syncLog   = JSON.parse(localStorage.getItem("gtj_log")     || "[]");
+let settings  = Object.assign({interval: 60, demo: true},
+                 JSON.parse(localStorage.getItem("gtj_set") || "{}"));
+let knownIds = new Set();       // every job id ever seen this session
+let newIds   = new Set();       // discovered since page open -> "JUST POSTED"
+let detailId = null;
+
+/* active filter state */
+const F = { q: "", city: "all", exp: "all", skill: null, date: "all" };
+
+const persist = (k, v) => localStorage.setItem("gtj_" + k, JSON.stringify(v));
+
+/* ---------- time formatting ---------- */
+function ago(t){
+  const d = Date.now() - t;
+  if (d < 0) return "just now";
+  if (d < MIN)     return Math.max(1, Math.round(d / MIN)) + " min ago";
+  if (d < DAY)     return Math.round(d / HOUR) + " hrs ago";
+  return Math.round(d / DAY) + " days ago";
+}
+function badge(t){
+  const d = Date.now() - t;
+  if (d < 30 * MIN) return {cls: "new", txt: "🆕 Just Posted"};
+  if (d < DAY)      return {cls: "new", txt: "New Today"};
+  return null;
+}
+
+/* ---------- toasts ---------- */
+function toast(html, title){
+  const el = document.createElement("div");
+  el.className = "toast";
+  el.innerHTML = `<span class="t">${esc(title || "Live")}</span><span>${html}</span>`;
+  const box = $("#toasts");
+  if (box.children.length > 4) box.firstElementChild.remove();
+  box.appendChild(el);
+  setTimeout(() => { el.style.transition = "opacity .4s"; el.style.opacity = 0;
+                     setTimeout(() => el.remove(), 400); }, 5200);
+}
+
+/* ============================================================
+   SEARCH + FILTER LOGIC  (the fixed engine)
+   - real-time: fires on every input keystroke (no button needed)
+   - case-insensitive everywhere
+   - multi-word: EVERY word must match somewhere (word-AND),
+     so "python django" narrows, "simform react" finds the right card
+   - searched fields: title, company, city, skills, level, salary, summary
+   - combines with City / Experience / Skill-chip / Date filters
+   ============================================================ */
+function jobHaystack(j){
+  // one lowercase string with all searchable content (cached on the job)
+  if (!j._hay) {
+    j._hay = [j.title, j.company, j.city, j.level, j.salary,
+              (j.skills || []).join(" "), j.summary || ""]
+              .join(" \u0001 ").toLowerCase();
+  }
+  return j._hay;
+}
+
+function matchesSearch(j){
+  if (!F.q) return true;
+  const hay = jobHaystack(j);
+  // every whitespace-separated word must appear somewhere
+  return F.q.toLowerCase().split(/\s+/).filter(Boolean).every(w => hay.includes(w));
+}
+
+function matchesFilters(j){
+  if (F.city !== "all" && j.city !== F.city) return false;
+  if (F.exp  !== "all" && j.experience !== F.exp) return false;
+  if (F.skill && !(j.skills || []).some(s =>
+        s.toLowerCase().includes(F.skill.toLowerCase()))) return false;
+  if (F.date !== "all") {
+    const d = Date.now() - j.posted;
+    if (F.date === "1" && d > HOUR)      return false;
+    if (F.date === "0" && d > DAY)       return false;
+    if (F.date === "7" && d > 7 * DAY)   return false;
+  }
+  return true;
+}
+
+const visibleJobs = () =>
+  jobs.filter(j => matchesSearch(j) && matchesFilters(j))
+      .sort((a, b) => b.posted - a.posted);   // latest first, always
+
+/* ============================================================
+   RENDERING
+   ============================================================ */
+function jobCard(j){
+  const c = COMPANIES[j.company] || {logo: "??", color: "#64748b"};
+  const b = badge(j.posted);
+  const isSaved = savedIds.includes(j.id);
+  const flash = newIds.has(j.id) ? " flash" : "";
+  const isLI = j.source === "linkedin";
+  return `<article class="jcard${flash}" data-id="${j.id}">
+    ${b ? `<span class="bmsg ${b.cls}">${b.txt}</span>` : ""}
+    ${isLI ? `<span class="bmsg li" title="Synced live from LinkedIn">in LinkedIn</span>` : ""}
+    <div class="jtop" style="padding-top:${b || isLI ? "18px" : "0"}">
+      <div class="jlogo" style="background:${isLI ? "#0a66c2" : c.color}">${esc(c.logo)}</div>
+      <div class="jmain">
+        <div class="jtitle" data-open="${j.id}">${esc(j.title)}</div>
+        <div class="jcomp">${esc(j.company)}</div>
+        <div class="jloc">📍 ${esc(j.city)}</div>
+      </div>
+    </div>
+    <div class="jmeta">
+      ${j.salary ? `<span class="tag sal">💰 ${esc(j.salary)}</span>` : ""}
+      <span class="tag ${j.experience === "fresher" ? "fresh" : "exp"}">
+        ${j.experience === "fresher" ? "🌱 Fresher" : "🧑‍💻 " + esc(j.level)}</span>
+      ${(j.skills || []).slice(0, 4).map(s => `<span class="tag">${esc(s)}</span>`).join("")}
+    </div>
+    <div class="jfoot">
+      <span class="ptime">🕒 ${ago(j.posted)}</span>
+      <button class="bkm ${isSaved ? "on" : ""}" data-save="${j.id}"
+              title="${isSaved ? "Remove from saved" : "Save job"}">${isSaved ? "★" : "☆"}</button>
+      <a class="btn apply sm" href="${j.applyUrl}" target="_blank"
+         rel="noopener noreferrer">Apply Now ↗</a>
+    </div>
+  </article>`;
+}
+
+function renderJobs(){
+  const list = visibleJobs();
+  $("#jobs-grid").innerHTML = list.length
+    ? list.map(jobCard).join("")
+    : `<div class="empty" style="grid-column:1/-1">
+         <div class="ic">🔍</div><b>No jobs match your filters</b><br>
+         Try a different keyword or <button class="linklike" data-clear="1">clear all filters</button>.
+       </div>`;
+  $("#res-count").innerHTML =
+    `Showing <b>${list.length}</b> of ${jobs.length} jobs`;
+  const activeChips = [];
+  if (F.q)          activeChips.push(`“${F.q}”`);
+  if (F.city !== "all") activeChips.push(F.city);
+  if (F.exp  !== "all") activeChips.push(F.exp === "fresher" ? "Fresher" : "Experienced");
+  if (F.skill)     activeChips.push(F.skill);
+  if (F.date !== "all") activeChips.push(
+    F.date === "1" ? "Last hour" : F.date === "0" ? "Today" : "This week");
+  $("#active-filters").innerHTML = activeChips.length
+    ? `<span class="lbl" style="margin:0">Filters:</span>` +
+      activeChips.map(a => `<span class="chip on">${esc(a)}</span>`).join("")
+    : "";
+  $("#btn-clear").style.display = activeChips.length ? "" : "none";
+}
+
+/* ---------- saved / alerts / stats / admin renders ---------- */
+function renderSaved(){
+  const list = jobs.filter(j => savedIds.includes(j.id))
+                   .sort((a, b) => b.posted - a.posted);
+  $("#saved-grid").innerHTML = list.length ? list.map(jobCard).join("")
+    : `<div class="empty" style="grid-column:1/-1"><div class="ic">☆</div>
+       <b>No saved jobs yet</b><br>Tap the star on any job card to bookmark it here.</div>`;
+  $("#saved-count").innerHTML =
+    `<b>${list.length}</b> saved job${list.length !== 1 ? "s" : ""}`;
+}
+
+function renderAlerts(){
+  const g = $("#alerts-grid");
+  if (!alerts.length) {
+    g.innerHTML = `<div class="empty" style="grid-column:1/-1"><div class="ic">🔔</div>
+      <b>No alerts yet</b><br>Add a keyword above — you'll get an instant popup
+      when a new matching job syncs in.</div>`;
+    return;
+  }
+  g.innerHTML = alerts.map((a, i) => {
+    const hay = j => (j.title + " " + j.skills.join(" ")).toLowerCase();
+    const n = jobs.filter(j => hay(j).includes(a.kw.toLowerCase())).length;
+    return `<div class="jcard"><div class="jtop">
+      <div class="jlogo" style="background:#fbbf24">🔔</div>
+      <div class="jmain">
+        <div class="jtitle">“${esc(a.kw)}”</div>
+        <div class="jcomp">${n} matching job${n !== 1 ? "s" : ""} right now</div>
+        <div class="jloc">Created ${ago(a.t)}</div>
+      </div></div>
+      <div class="jfoot">
+        <button class="bkm on" data-delalert="${i}" title="Delete alert">🗑</button>
+      </div></div>`;
+  }).join("");
+}
+
+function renderStats(){
+  const ahm   = jobs.filter(j => j.city === "Ahmedabad").length;
+  const vad   = jobs.filter(j => j.city === "Vadodara").length;
+  const rem   = jobs.filter(j => j.city === "Remote").length;
+  const li    = jobs.filter(j => j.source === "linkedin").length;
+  const fresh = jobs.filter(j => j.experience === "fresher").length;
+  const today = jobs.filter(j => Date.now() - j.posted < DAY).length;
+  $("#stats-kpis").innerHTML = `
+    <div class="kpi"><div class="n">${jobs.length}</div><div class="l">Total live jobs</div></div>
+    <div class="kpi"><div class="n g">${today}</div><div class="l">Posted in last 24 hrs</div></div>
+    <div class="kpi"><div class="n">${ahm}</div><div class="l">Ahmedabad jobs</div></div>
+    <div class="kpi"><div class="n">${vad}</div><div class="l">Vadodara jobs</div></div>
+    <div class="kpi"><div class="n w">${rem}</div><div class="l">Remote / Hybrid</div></div>
+    <div class="kpi"><div class="n" style="color:#0a66c2">${li}</div><div class="l">From LinkedIn</div></div>
+    <div class="kpi"><div class="n w">${fresh}</div><div class="l">Fresher openings</div></div>
+    <div class="kpi"><div class="n">${new Set(jobs.map(j => j.company)).size}</div><div class="l">Hiring companies</div></div>`;
+
+  const bySkill = {};
+  jobs.forEach(j => (j.skills || []).forEach(s => bySkill[s] = (bySkill[s] || 0) + 1));
+  const top = Object.entries(bySkill).sort((a, b) => b[1] - a[1]).slice(0, 8);
+  const max = top[0] ? top[0][1] : 1;
+  $("#stats-charts").innerHTML = `<div class="kpi" style="grid-column:1/-1">
+    <h4 style="color:var(--tx3);font-size:12.5px;text-transform:uppercase;
+       letter-spacing:.7px;margin-bottom:14px">In-demand skills (openings per skill)</h4>
+    ${top.map(([s, n]) => `<div style="display:flex;align-items:center;gap:10px;margin-bottom:8px">
+      <span style="width:96px;font-size:13px;color:var(--tx2);flex:none">${esc(s)}</span>
+      <div style="flex:1;background:var(--bg2);border-radius:6px;height:20px;overflow:hidden">
+        <div style="width:${Math.round(n / max * 100)}%;height:100%;
+             background:var(--grad);border-radius:6px"></div>
+      </div><b style="width:26px;font-size:13px;color:var(--acc)">${n}</b></div>`).join("")}
+  </div>`;
+
+  const byComp = {};
+  jobs.forEach(j => byComp[j.company] = (byComp[j.company] || 0) + 1);
+  const tc = Object.entries(byComp).sort((a, b) => b[1] - a[1]).slice(0, 10);
+  $("#stats-top").innerHTML =
+    `<tr><th>Company</th><th>City</th><th>Openings</th><th>Fresher roles</th><th>Newest post</th></tr>` +
+    tc.map(([c, n]) => {
+      const cj = jobs.filter(j => j.company === c);
+      return `<tr><td style="color:var(--tx);font-weight:600">${esc(c)}</td>
+        <td>${esc(cj[0].city)}</td><td class="ok">${n}</td>
+        <td>${cj.filter(j => j.experience === "fresher").length}</td>
+        <td>${ago(Math.max(...cj.map(j => j.posted)))}</td></tr>`;
+    }).join("");
+}
+
+function renderAdmin(){
+  $("#admin-kpis").innerHTML = `
+    <div class="kpi"><div class="n">${jobs.length}</div><div class="l">Jobs in index</div></div>
+    <div class="kpi"><div class="n g">${SYNC.count}</div><div class="l">Syncs this session</div></div>
+    <div class="kpi"><div class="n">${Object.keys(COMPANIES).length}</div><div class="l">Companies tracked</div></div>
+    <div class="kpi"><div class="n w">${settings.demo ? "ON" : "OFF"}</div><div class="l">Live-posting demo</div></div>`;
+  $("#admin-src").innerHTML =
+    `<tr><th>Company</th><th>City</th><th>Careers page (apply link)</th></tr>` +
+    Object.entries(COMPANIES).map(([n, c]) =>
+      `<tr><td style="color:var(--tx);font-weight:600">${esc(n)}</td><td>${esc(c.city)}</td>
+       <td><a href="${c.careers}" target="_blank" rel="noopener"
+        style="font-size:12px;word-break:break-all">${esc(c.careers)}</a></td></tr>`
+    ).join("");
+}
+
+function renderAdminLog(){
+  const el = $("#admin-log"); if (!el) return;
+  el.innerHTML = `<tr><th>Time</th><th>Sync event</th></tr>` +
+    (syncLog.length
+      ? syncLog.map(l => `<tr>
+          <td style="white-space:nowrap">${new Date(l.t).toLocaleTimeString("en-IN")}</td>
+          <td>${esc(l.msg)}</td></tr>`).join("")
+      : `<tr><td colspan="2" class="pnd">No sync yet — engine starts on load.</td></tr>`);
+}
+
+function renderHeader(){
+  $("#h-total").textContent    = jobs.length;
+  $("#h-new").textContent      = jobs.filter(j => Date.now() - j.posted < DAY).length;
+  $("#h-companies").textContent = new Set(jobs.map(j => j.company)).size;
+}
+
+function renderAll(){
+  renderJobs(); renderSaved(); renderAlerts(); renderStats();
+  renderAdmin(); renderAdminLog(); renderHeader();
+}
+
+/* ============================================================
+   JOB DETAIL VIEW
+   ============================================================ */
+function openDetail(id){
+  const j = jobs.find(x => x.id === id); if (!j) return;
+  detailId = id;
+  const c = COMPANIES[j.company] || {logo: "??", color: "#64748b"};
+  const b = badge(j.posted);
+  const isSaved = savedIds.includes(j.id);
+  $("#detail-root").innerHTML = `
+    <button class="back" data-view="jobs">← Back to all jobs</button>
+    <div class="dhero">
+      ${b ? `<span class="bmsg ${b.cls}" style="top:18px;right:18px">${b.txt}</span>` : ""}
+      <div class="jtop">
+        <div class="jlogo" style="background:${c.color};width:64px;height:64px;
+             font-size:20px;border-radius:14px">${esc(c.logo)}</div>
+        <div class="jmain">
+          <h2>${esc(j.title)}</h2>
+          <div class="jcomp" style="font-size:15px">${esc(j.company)}</div>
+          <div class="jloc" style="font-size:13px">📍 ${esc(j.city)} · 🕒 Posted ${ago(j.posted)}</div>
+        </div>
+      </div>
+      <div class="jmeta" style="margin-top:16px">
+        ${j.salary ? `<span class="tag sal">💰 ${esc(j.salary)}</span>` : ""}
+        <span class="tag ${j.experience === "fresher" ? "fresh" : "exp"}">
+          ${j.experience === "fresher" ? "🌱 Fresher friendly" : "🧑‍💻 " + esc(j.level)}</span>
+        ${(j.skills || []).map(s => `<span class="tag">${esc(s)}</span>`).join("")}
+      </div>
+    </div>
+    <div class="dgrid">
+      <div class="dbody jd">
+        <h3>Job Description</h3>
+        <p>${esc(j.summary) || "Full description available on the company's official career page."}</p>
+        <h3>Responsibilities</h3>
+        <ul>
+          <li>Build and ship features using <b>${esc((j.skills || []).slice(0, 3).join(", ") || "the core stack")}</b> as part of the ${esc(j.company)} engineering team.</li>
+          <li>Collaborate with designers, QA and project managers across the delivery lifecycle.</li>
+          <li>Write clean, tested and documented code following team standards.</li>
+          <li>Participate in code reviews, sprint planning and continuous improvement.</li>
+        </ul>
+        <h3>Qualifications &amp; Eligibility</h3>
+        <ul>
+          <li>${j.experience === "fresher"
+              ? "Any graduate (BE / B.Tech / MCA / BCA) from the 2024–2026 batches may apply."
+              : "Relevant degree plus hands-on experience matching the level mentioned above."}</li>
+          <li>Strong fundamentals in ${esc((j.skills || [])[0] || "software development")} and problem solving.</li>
+          <li>Good written &amp; verbal English communication.</li>
+          <li>Willing to work from the ${esc(j.city)} office${j.experience === "experienced" ? " (hybrid options may apply)" : ""}.</li>
+        </ul>
+        <h3>Perks &amp; Benefits</h3>
+        <ul>
+          <li>Health insurance, paid leave and festival perks.</li>
+          <li>Learning budget and certification support.</li>
+          <li>Five-day work week with flexible hours.</li>
+        </ul>
+      </div>
+      <div class="dside">
+        <div class="sbox">
+          <h4>Job Summary</h4>
+          <div class="kv"><span class="k">Company</span><span class="v">${esc(j.company)}</span></div>
+          <div class="kv"><span class="k">Location</span><span class="v">${esc(j.city)}</span></div>
+          <div class="kv"><span class="k">Experience</span><span class="v">${j.experience === "fresher" ? "Fresher" : esc(j.level)}</span></div>
+          <div class="kv"><span class="k">Salary</span><span class="v">${j.salary ? esc(j.salary) : "Not disclosed"}</span></div>
+          <div class="kv"><span class="k">Posted</span><span class="v">${ago(j.posted)}</span></div>
+          <div class="kv"><span class="k">Source</span><span class="v">${j.source === "linkedin" ? "🔗 LinkedIn (live sync)" : "Official careers page"}</span></div>
+        </div>
+        <a class="btn apply" style="width:100%" href="${j.applyUrl}" target="_blank"
+           rel="noopener noreferrer">Apply Now — Official Site ↗</a>
+        <button class="btn ghost" style="width:100%" data-save="${j.id}">
+          ${isSaved ? "★ Saved — view in Saved tab" : "☆ Save this Job"}</button>
+        <div style="font-size:11.5px;color:var(--tx3);text-align:center;line-height:1.5">
+          You will be redirected directly to <b>${esc(j.company)}</b>'s official
+          careers portal. We never ask for your resume or personal data.</div>
+      </div>
+    </div>`;
+  showView("detail");
+}
+
+/* ============================================================
+   SYNC ENGINE — re-checks jobs.json (the "source of truth")
+   every N seconds; new ids surface with a "Just Posted" flash,
+   a toast and alert-keyword checks. postDelayMinutes entries are
+   held back by the sync engine so they appear "live" later.
+   ============================================================ */
+const SYNC = { running: false, count: 0 };
+
+function ingest(raw, isInitial){
+  let added = 0;
+  const pending = [];
+  raw.jobs.forEach(o => {
+    if (knownIds.has(o.id)) return;
+    knownIds.add(o.id);
+    const delay = (o.postDelayMinutes || 0) * MIN;
+    if (!isInitial && delay === 0) {
+      // genuinely new since last sync — goes live immediately
+      addJob(o, 0); added++;
+    } else if (isInitial && delay > 0) {
+      pending.push(o);                       // staged demo posting
+    } else {
+      addJob(o, o.postedMinutesAgo * MIN);   // part of initial dataset
+    }
+  });
+  return { added, pending };
+}
+
+function addJob(o, ageMs){
+  let posted;
+  if (o.postedIso) {                    // LinkedIn/sync format
+    let iso = o.postedIso;
+    if (iso.length === 10) iso += "T09:00:00Z";
+    posted = new Date(iso).getTime();
+  } else {
+    posted = Date.now() - ageMs;
+  }
+  const j = {
+    id: o.id, title: o.title, company: o.company,
+    city: o.city || (COMPANIES[o.company] || {}).city || "",
+    salary: o.salary || "", experience: o.experience || "experienced",
+    level: o.level || "", skills: o.skills || [], summary: o.summary || "",
+    applyUrl: o.applyUrl || (COMPANIES[o.company] || {}).careers || "#",
+    source: o.source || "curated", liUrn: o.liUrn || null,
+    posted: isNaN(posted) ? Date.now() : posted,
+  };
+  jobs.push(j);
+  if (ageMs === 0 && !o.postedIso) newIds.add(j.id);
+  return j;
+}
+
+/* ============================================================
+   LINKEDIN LIVE FETCH (client-side, best-effort)
+   Tries LinkedIn's guest jobs API directly from the visitor's
+   browser. If the network blocks it (CORS / 429), the portal
+   simply keeps serving jobs.json — the GitHub Actions workflow
+   refreshes that file every hour, so nothing is lost.
+   ============================================================ */
+const LI_KEYWORDS = ["software developer", "web developer", "python",
+                     "react developer", "data analyst", "devops", "QA", "fresher"];
+const LI_STATE = { ran: false, added: 0, failed: false };
+
+function liParseHTML(html){
+  const doc = new DOMParser().parseFromString(html, "text/html");
+  return [...doc.querySelectorAll(".base-search-card")].map(x => ({
+    u: x.getAttribute("data-entity-urn") || "",
+    t: (x.querySelector(".base-search-card__title")?.textContent || "").trim(),
+    c: (x.querySelector(".base-search-card__subtitle")?.textContent || "").trim(),
+    l: (x.querySelector(".job-search-card__location")?.textContent || "").trim(),
+    d: x.querySelector("time")?.getAttribute("datetime") || "",
+    a: x.querySelector(".base-card__full-link")?.getAttribute("href") || "",
+  })).filter(o => o.u && o.t);
+}
+
+async function liFetchOne(kw, city){
+  const u = "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=" +
+            encodeURIComponent(kw) + "&location=" + encodeURIComponent(city + ", Gujarat, India") +
+            "&f_TPR=r2592000&sortBy=DD&start=0";
+  const r = await fetch(u, {cache: "no-store"});
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  return liParseHTML(await r.text());
+}
+
+function liCity(loc){
+  const s = loc.toLowerCase();
+  if (s.includes("ahmedabad") || s.includes("gandhinagar")) return "Ahmedabad";
+  if (s.includes("vadodara") || s.includes("baroda")) return "Vadodara";
+  if (s.includes("remote") || s.includes("hybrid")) return "Remote";
+  return null;
+}
+
+const LI_IT = /developer|engineer|software|analyst|qa|tester|devops|data|cloud|admin|flutter|react|angular|python|java|\.net|php|node|android|ios|machine learning|ai|full ?stack|programmer|ui.?ux|scrum/i;
+const LI_NOT_IT = /sales|marketing|recruiter|accountant|finance|nurse|teacher|civil|mechanical|electrical/i;
+
+async function linkedinLiveFetch(){
+  if (LI_STATE.ran) return;
+  LI_STATE.ran = true;
+  let ok = 0, fail = 0, added = 0;
+  const el = $("#li-status");
+  for (const city of ["Ahmedabad", "Vadodara"]) {
+    for (const kw of LI_KEYWORDS) {
+      try {
+        const cards = await liFetchOne(kw, city);
+        ok++;
+        const raw = { jobs: cards.map(o => {
+          const c = liCity(o.l);
+          if (!c) return null;
+          const title = o.t;
+          if (!LI_IT.test(title) || LI_NOT_IT.test(title)) return null;
+          const key = o.u.replace("urn:li:jobPosting:", "");
+          return { id: "L" + key.slice(-8), title, company: o.c || "Unknown",
+                   city: c, experience: /intern|trainee|fresher|graduate/i.test(title) ? "fresher" : "experienced",
+                   level: /senior|lead|principal|architect/i.test(title) ? "5-10 yrs" : "1-5 yrs",
+                   skills: [kw.split(" ")[0].replace(/^./, m => m.toUpperCase())],
+                   summary: "Live posting synced from LinkedIn — " + o.l +
+                            ". Click Apply to view the full description and apply on LinkedIn.",
+                   applyUrl: (o.a || "").split("?")[0] || "https://www.linkedin.com/jobs/",
+                   postedIso: o.d || new Date().toISOString().slice(0, 10),
+                   source: "linkedin", liUrn: key };
+        }).filter(Boolean) };
+        raw.jobs = raw.jobs.filter(o => !knownIds.has(o.id));
+        if (raw.jobs.length) {
+          raw.companies = {};   // li jobs carry their own company info
+          ingest(raw, false);
+          added += raw.jobs.length;
+        }
+      } catch (e) { fail++; }
+    }
+  }
+  LI_STATE.added = added; LI_STATE.failed = fail > ok;
+  if (el) el.innerHTML = fail === 16
+    ? `<span class="chip" style="border-color:#f87171;color:#f87171">Browser can't reach LinkedIn directly (CORS) — jobs.json auto-sync (hourly) is your data source</span>`
+    : `<span class="chip" style="border-color:#34d399;color:#34d399">Live from LinkedIn: ${added} new · ${ok}/16 queries OK${fail ? " · " + fail + " blocked" : ""}</span>`;
+  if (added > 0) {
+    toast(`🔗 LinkedIn live: <b>${added}</b> new job${added > 1 ? "s" : ""} added!`, "in");
+    log(`LinkedIn live fetch: +${added} jobs (${ok} ok / ${fail} blocked)`);
+    checkAlerts(jobs.filter(j => j.source === "linkedin" && (Date.now() - j.posted) < 3600000));
+    renderAll();
+  } else {
+    log(`LinkedIn live fetch: no new postings (${ok} ok / ${fail} blocked)`);
+  }
+}
+
+async function fetchJobsJSON(){
+  if (window.EMBEDDED_JOBS)
+    return Promise.resolve(JSON.parse(JSON.stringify(window.EMBEDDED_JOBS)));
+  try {
+    const r = await fetch("jobs.json", {cache: "no-store"});
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    const d = await r.json();
+    persist("cache", d);                 // cache for offline fallback
+    return d;
+  } catch (e) {
+    const c = localStorage.getItem("gtj_cache");
+    if (c) { log("Network fetch failed — using cached jobs.json"); return JSON.parse(c); }
+    throw e;
+  }
+}
+
+async function runSync(manual){
+  if (SYNC.running) return;
+  SYNC.running = true;
+  $("#h-sync").textContent = "…";
+  try {
+    const raw = await fetchJobsJSON();
+    COMPANIES = raw.companies || COMPANIES;
+    const { added } = ingest(raw, false);
+    if (added > 0) {
+      toast(`<b>${added}</b> new job${added > 1 ? "s" : ""} just went live — check the top of the list!`, "⟳ Sync");
+      const fresh = jobs.filter(j => newIds.has(j.id));
+      checkAlerts(fresh);
+    }
+    if (manual) toast(`Sync done — index refreshed, ${added} new job${added !== 1 ? "s" : ""}.`, "⟳ Manual sync");
+    log(`Sync ${manual ? "(manual)" : ""}: ${added} new · ${jobs.length} total`);
+    $("#h-sync").textContent = "just now";
+  } catch (e) {
+    if (manual) toast("Sync failed — jobs.json unreachable (offline?).", "⚠");
+    log("Sync failed: " + e.message);
+    $("#h-sync").textContent = "offline";
+  }
+  SYNC.running = false; SYNC.count++;
+  renderAll();
+}
+
+function checkAlerts(newJobs){
+  if (!newJobs?.length || !alerts.length) return;
+  newJobs.forEach(j => {
+    const hay = (j.title + " " + j.skills.join(" ") + " " + j.company).toLowerCase();
+    alerts.forEach(a => {
+      if (hay.includes(a.kw.toLowerCase()))
+        toast(`New match for “<b>${esc(a.kw)}</b>” — <b>${esc(j.title)}</b> at ${esc(j.company)}`, "🔔 Alert");
+    });
+  });
+}
+
+function log(msg){
+  syncLog.unshift({ t: Date.now(), msg });
+  syncLog = syncLog.slice(0, 40);
+  persist("log", syncLog);
+  renderAdminLog();
+}
+
+/* countdown ticker */
+let syncTimer = null, cdTimer = null, cd = 60;
+function restartTicker(){
+  clearInterval(syncTimer); clearInterval(cdTimer);
+  const secs = settings.interval || 60;
+  cd = secs;
+  $("#sync-cd").textContent = cd;
+  $("#sync-min").textContent = Math.round(secs / 60);
+  syncTimer = setInterval(() => { runSync(false); cd = secs; }, secs * 1000);
+  cdTimer  = setInterval(() => { cd = Math.max(0, cd - 1);
+                                const el = $("#sync-cd"); if (el) el.textContent = cd; }, 1000);
+}
+
+/* ============================================================
+   ACTIONS
+   ============================================================ */
+function toggleSave(id){
+  const i = savedIds.indexOf(id);
+  if (i >= 0) { savedIds.splice(i, 1); toast("Removed from saved jobs", "☆"); }
+  else { savedIds.push(id); toast("Job saved! Find it under the <b>Saved</b> tab.", "★"); }
+  persist("saved", savedIds);
+  renderAll();
+  if (detailId === id) openDetail(id);
+}
+function delAlert(i){ alerts.splice(i, 1); persist("alerts", alerts); renderAlerts(); }
+function addAlert(){
+  const kw = $("#al-kw").value.trim();
+  if (!kw) { toast("Type a keyword first", "🔔"); return; }
+  if (alerts.some(a => a.kw.toLowerCase() === kw.toLowerCase()))
+    { toast("This alert already exists", "🔔"); return; }
+  alerts.push({ kw, t: Date.now() }); persist("alerts", alerts);
+  $("#al-kw").value = ""; renderAlerts();
+  toast(`Alert added for “<b>${esc(kw)}</b>” — you'll be notified on new matches`, "🔔");
+}
+
+/* Clear ALL filters in one click */
+function clearFilters(){
+  F.q = ""; F.city = "all"; F.exp = "all"; F.skill = null; F.date = "all";
+  $("#q").value = ""; $("#f-city").value = "all"; $("#f-exp").value = "all";
+  $$(".f-skill").forEach(x => x.classList.remove("on"));
+  $$(".f-date").forEach(x => x.classList.toggle("on", x.dataset.d === "all"));
+  renderJobs();
+}
+
+function showView(v){
+  ["jobs", "detail", "saved", "stats", "alerts", "admin"].forEach(x =>
+    $("#v-" + x).classList.toggle("hide", x !== v));
+  $$("#nav .nv").forEach(b => b.classList.toggle("on", b.dataset.v === v));
+  if (v !== "detail") window.scrollTo({ top: 0 });
+}
+
+/* ============================================================
+   EVENT WIRING (delegated — survives re-renders)
+   ============================================================ */
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-open],[data-save],[data-view],[data-delalert],[data-clear]");
+  if (!t) return;
+  if (t.dataset.open)  { openDetail(t.dataset.open); return; }
+  if (t.dataset.save)  { toggleSave(t.dataset.save); return; }
+  if (t.dataset.view)  { showView(t.dataset.view); renderAll(); return; }
+  if (t.dataset.delalert !== undefined) { delAlert(+t.dataset.delalert); return; }
+  if (t.dataset.clear) { clearFilters(); return; }
+});
+
+/* ---- THE REAL-TIME SEARCH FIX: filter on every keystroke ---- */
+let qTimer = null;
+$("#q").addEventListener("input", e => {
+  F.q = e.target.value.trim();
+  clearTimeout(qTimer);
+  qTimer = setTimeout(renderJobs, 80);   // tiny debounce for smoothness
+});
+$("#q").addEventListener("keydown", e => {
+  if (e.key === "Enter") { e.preventDefault(); clearTimeout(qTimer); renderJobs(); }
+});
+
+$("#f-city").addEventListener("change", e => { F.city = e.target.value; renderJobs(); });
+$("#f-exp").addEventListener("change",  e => { F.exp  = e.target.value; renderJobs(); });
+$("#btn-search").addEventListener("click", () => {
+  F.q = $("#q").value.trim(); renderJobs();
+});
+$("#btn-clear").addEventListener("click", clearFilters);
+
+$$(".f-skill").forEach(b => b.addEventListener("click", () => {
+  const wasOn = b.classList.contains("on");
+  $$(".f-skill").forEach(x => x.classList.remove("on"));
+  if (wasOn) F.skill = null;
+  else { b.classList.add("on"); F.skill = b.dataset.s; }
+  renderJobs();
+}));
+$$(".f-date").forEach(b => b.addEventListener("click", () => {
+  $$(".f-date").forEach(x => x.classList.remove("on"));
+  b.classList.add("on"); F.date = b.dataset.d; renderJobs();
+}));
+
+$$("#nav .nv").forEach(b => b.addEventListener("click", () => {
+  showView(b.dataset.v); renderAll();
+}));
+
+$("#al-add").addEventListener("click", addAlert);
+$("#sync-now").addEventListener("click", () => { toast("Sync started…", "⟳"); runSync(true); });
+$("#sync-int").addEventListener("change", e => {
+  settings.interval = +e.target.value; persist("set", settings);
+  restartTicker(); toast("Auto-sync interval set to " + e.target.value + "s", "⚙");
+});
+
+/* manual job add (admin) */
+$("#aj-add").addEventListener("click", () => {
+  const title = $("#aj-title").value.trim(), comp = $("#aj-comp").value.trim();
+  if (!title || !comp) { toast("Job title and company are required", "⚠"); return; }
+  const o = {
+    id: "A" + Date.now(), title, company: comp,
+    city: $("#aj-city").value,
+    salary: $("#aj-sal").value.trim(),
+    experience: $("#aj-exp").value,
+    level: $("#aj-exp").value === "fresher" ? "0-1 yrs" : "1-3 yrs",
+    skills: $("#aj-skills").value.split(",").map(s => s.trim()).filter(Boolean),
+    summary: $("#aj-jd").value.trim(),
+    applyUrl: $("#aj-url").value.trim() || "https://www.google.com/search?q=" +
+              encodeURIComponent(comp + " careers"),
+    postedMinutesAgo: Math.max(0, +$("#aj-time").value || 0),
+  };
+  if (!COMPANIES[comp])
+    COMPANIES[comp] = { city: o.city, logo: comp.slice(0, 2).toUpperCase(),
+                        color: "#64748b", careers: o.applyUrl, website: o.applyUrl };
+  knownIds.add(o.id);
+  const j = addJob(o, o.postedMinutesAgo * MIN);
+  ["#aj-title", "#aj-comp", "#aj-sal", "#aj-url", "#aj-skills", "#aj-jd", "#aj-time"]
+    .forEach(s => $(s).value = "");
+  log(`Manual add: "${title}" @ ${comp}`);
+  toast("Job added and published", "✅");
+  checkAlerts([j]);
+  renderAll();
+});
+
+$("#md-close").addEventListener("click", () => $("#modal-bg").classList.remove("show"));
+$("#modal-bg").addEventListener("click", e => {
+  if (e.target.id === "modal-bg") e.target.classList.remove("show");
+});
+
+/* ============================================================
+   BOOT
+   ============================================================ */
+(async function init(){
+  $("#sync-int").value = String(settings.interval || 60);
+  try {
+    const raw = await fetchJobsJSON();
+    COMPANIES = raw.companies || {};
+    ingest(raw, true);
+    log(`Loaded ${jobs.length} jobs from ${Object.keys(COMPANIES).length} Gujarat companies`);
+  } catch (e) {
+    log("Boot failed — jobs.json unreachable: " + e.message);
+    $("#jobs-grid").innerHTML =
+      `<div class="empty" style="grid-column:1/-1"><div class="ic">⚠</div>
+       <b>Could not load jobs.json</b><br>Open this portal via a local server
+       (see README) — file:// fetch is blocked by browsers.</div>`;
+  }
+  renderAll();
+  restartTicker();
+  runSync(false);          // immediate first sync
+  linkedinLiveFetch();     // best-effort live LinkedIn pull (see LI_STATE)
+
+  /* staged "live posting" demo: a brand-new Radixweb junior role
+     drops into the list ~2.5 min after the page opens (postDelayMinutes) */
+  if (settings.demo) {
+    setTimeout(async () => {
+      try {
+        const raw = await fetchJobsJSON();
+        raw.jobs = raw.jobs.filter(o => o.postDelayMinutes);
+        const staged = raw.jobs.filter(o => !knownIds.has(o.id));
+        if (staged.length) {
+          ingest({ jobs: staged }, false);
+          toast(`🆕 New job just posted: <b>${esc(staged[0].title)}</b> at
+                 <b>${esc(staged[0].company)}</b> — it's at the top now!`, "Live");
+          log(`New posting detected: "${staged[0].title}" @ ${staged[0].company}`);
+          const fresh = jobs.filter(j => newIds.has(j.id));
+          checkAlerts(fresh);
+          renderAll();
+        }
+      } catch (e) { /* demo only */ }
+    }, 150000);
+  }
+})();
+
+</script>
+</body>
+</html>

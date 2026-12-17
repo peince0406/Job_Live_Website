@@ -1,0 +1,50 @@
+name: LinkedIn Auto-Sync
+
+# Every hour: pull the latest Ahmedabad/Vadodara IT jobs from LinkedIn's
+# guest jobs API and commit the refreshed jobs.json. GitHub Pages redeploys
+# the site automatically after the commit, so the portal stays live.
+
+on:
+  schedule:
+    - cron: "0 * * * *"        # hourly (top of the hour)
+  workflow_dispatch: {}        # also runnable manually from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: linkedin-sync
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install requests
+        run: pip install requests
+
+      - name: Fetch LinkedIn jobs & update jobs.json
+        env:
+          UA: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+        run: python linkedin_sync.py
+
+      - name: Commit refreshed jobs.json
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add jobs.json
+          if git diff --cached --quiet; then
+            echo "No new jobs — nothing to commit."
+          else
+            git commit -m "chore(sync): refresh LinkedIn jobs [skip ci]"
+            git push
+          fi

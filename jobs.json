@@ -1,0 +1,2184 @@
+{
+ "companies": {
+  "Simform": {
+   "city": "Ahmedabad",
+   "logo": "SF",
+   "color": "#22d3ee",
+   "careers": "https://www.simform.com/careers/",
+   "website": "https://www.simform.com"
+  },
+  "TatvaSoft": {
+   "city": "Ahmedabad",
+   "logo": "TS",
+   "color": "#4f46e5",
+   "careers": "https://www.tatvasoft.com/career",
+   "website": "https://www.tatvasoft.com"
+  },
+  "Radixweb": {
+   "city": "Ahmedabad",
+   "logo": "RX",
+   "color": "#f97316",
+   "careers": "https://radixweb.com/careers",
+   "website": "https://radixweb.com"
+  },
+  "eInfochips": {
+   "city": "Ahmedabad",
+   "logo": "EIC",
+   "color": "#16a34a",
+   "careers": "https://careers.smartrecruiters.com/EInfochips1",
+   "website": "https://www.einfochips.com"
+  },
+  "Hidden Brains": {
+   "city": "Ahmedabad",
+   "logo": "HB",
+   "color": "#dc2626",
+   "careers": "https://www.hiddenbrains.com/careers.html",
+   "website": "https://www.hiddenbrains.com"
+  },
+  "IndiaNIC": {
+   "city": "Ahmedabad",
+   "logo": "IN",
+   "color": "#0ea5e9",
+   "careers": "https://www.indianic.com/careers",
+   "website": "https://www.indianic.com"
+  },
+  "ManekTech": {
+   "city": "Ahmedabad",
+   "logo": "MT",
+   "color": "#6366f1",
+   "careers": "https://www.manektech.com/career/",
+   "website": "https://www.manektech.com"
+  },
+  "OpenXcell": {
+   "city": "Ahmedabad",
+   "logo": "OX",
+   "color": "#f59e0b",
+   "careers": "https://www.openxcell.com/company/career-and-culture",
+   "website": "https://www.openxcell.com"
+  },
+  "SoluLab": {
+   "city": "Ahmedabad",
+   "logo": "SL",
+   "color": "#34d399",
+   "careers": "https://www.solulab.com/career/",
+   "website": "https://www.solulab.com"
+  },
+  "Vrinsoft": {
+   "city": "Ahmedabad",
+   "logo": "VS",
+   "color": "#fb7185",
+   "careers": "https://www.vrinsofts.com/career.html",
+   "website": "https://www.vrinsofts.com"
+  },
+  "Sapphire Software Solutions": {
+   "city": "Ahmedabad",
+   "logo": "SS",
+   "color": "#a78bfa",
+   "careers": "https://www.sapphiresolutions.net/careers",
+   "website": "https://www.sapphiresolutions.net"
+  },
+  "TechMayntra": {
+   "city": "Ahmedabad",
+   "logo": "TM",
+   "color": "#f472b6",
+   "careers": "https://techmayntra.com/careers/",
+   "website": "https://techmayntra.com"
+  },
+  "Ahex Technologies": {
+   "city": "Ahmedabad",
+   "logo": "AH",
+   "color": "#60a5fa",
+   "careers": "https://www.ahex.co/careers",
+   "website": "https://www.ahex.co"
+  },
+  "iFlair": {
+   "city": "Ahmedabad",
+   "logo": "IF",
+   "color": "#fbbf24",
+   "careers": "https://www.iflair.com/career/",
+   "website": "https://www.iflair.com"
+  },
+  "SPEC INDIA": {
+   "city": "Ahmedabad",
+   "logo": "SI",
+   "color": "#38bdf8",
+   "careers": "https://www.spec-india.com/current-opening",
+   "website": "https://www.spec-india.com"
+  },
+  "7Span": {
+   "city": "Ahmedabad",
+   "logo": "7S",
+   "color": "#c084fc",
+   "careers": "https://7span.com/careers",
+   "website": "https://7span.com"
+  },
+  "Rishabh Software": {
+   "city": "Vadodara",
+   "logo": "RS",
+   "color": "#22c55e",
+   "careers": "https://www.rishabhsoft.com/careers",
+   "website": "https://www.rishabhsoft.com"
+  },
+  "L&T Technology Services": {
+   "city": "Vadodara",
+   "logo": "LT",
+   "color": "#00b5e2",
+   "careers": "https://www.ltts.com/careers",
+   "website": "https://www.ltts.com"
+  },
+  "Novumlogic": {
+   "city": "Vadodara",
+   "logo": "NL",
+   "color": "#fb923c",
+   "careers": "https://novumlogic.com/",
+   "website": "https://novumlogic.com"
+  },
+  "Pavans Group": {
+   "city": "Vadodara",
+   "logo": "PG",
+   "color": "#4ade80",
+   "careers": "https://pavansgroup.com/careers",
+   "website": "https://pavansgroup.com"
+  },
+  "Atyantik Technologies": {
+   "city": "Vadodara",
+   "logo": "AT",
+   "color": "#facc15",
+   "careers": "https://atyantik.com/careers",
+   "website": "https://atyantik.com"
+  },
+  "Collonmade": {
+   "city": "Vadodara",
+   "logo": "CM",
+   "color": "#e879f9",
+   "careers": "https://collonmade.com/careers",
+   "website": "https://collonmade.com"
+  },
+  "Oracle": {
+   "city": "Ahmedabad",
+   "logo": "OR",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/data-systems-software-engineer-2-at-oracle-4501101210",
+   "website": "https://in.linkedin.com/jobs/view/data-systems-software-engineer-2-at-oracle-4501101210"
+  },
+  "Tata Electronics": {
+   "city": "Ahmedabad",
+   "logo": "TA",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/senior-net-core-developer-at-tata-electronics-4499556428",
+   "website": "https://in.linkedin.com/jobs/view/senior-net-core-developer-at-tata-electronics-4499556428"
+  },
+  "Prudent Corporate Advisory Services Ltd.": {
+   "city": "Ahmedabad",
+   "logo": "PR",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/dotnet-developer-at-prudent-corporate-advisory-services-ltd-4492295117",
+   "website": "https://in.linkedin.com/jobs/view/dotnet-developer-at-prudent-corporate-advisory-services-ltd-4492295117"
+  },
+  "Trading Technologies": {
+   "city": "Ahmedabad",
+   "logo": "TR",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-%E2%80%93-react-typescript-python-snowflake-at-trading-technologies-4496922944",
+   "website": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-%E2%80%93-react-typescript-python-snowflake-at-trading-technologies-4496922944"
+  },
+  "Infilon Technologies Pvt ltd": {
+   "city": "Ahmedabad",
+   "logo": "IN",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/sr-net-developer-5%2B-years-immediate-joiner-ahmedabad-at-infilon-technologies-pvt-ltd-4501645403",
+   "website": "https://in.linkedin.com/jobs/view/sr-net-developer-5%2B-years-immediate-joiner-ahmedabad-at-infilon-technologies-pvt-ltd-4501645403"
+  },
+  "Neurensic": {
+   "city": "Ahmedabad",
+   "logo": "NE",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-%E2%80%93-react-typescript-python-snowflake-at-neurensic-4496834985",
+   "website": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-%E2%80%93-react-typescript-python-snowflake-at-neurensic-4496834985"
+  },
+  "Azilen Technologies": {
+   "city": "Ahmedabad",
+   "logo": "AZ",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/senior-software-engineer-net%2Bangular-at-azilen-technologies-4497607584",
+   "website": "https://in.linkedin.com/jobs/view/senior-software-engineer-net%2Bangular-at-azilen-technologies-4497607584"
+  },
+  "Ishan Technologies": {
+   "city": "Ahmedabad",
+   "logo": "IS",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/software-developer-python-%2B-postgresql-at-ishan-technologies-4488710018",
+   "website": "https://in.linkedin.com/jobs/view/software-developer-python-%2B-postgresql-at-ishan-technologies-4488710018"
+  },
+  "PRISHUSOFT": {
+   "city": "Ahmedabad",
+   "logo": "PR",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/asp-net-mvc-core-developer-at-prishusoft-4493431297",
+   "website": "https://in.linkedin.com/jobs/view/asp-net-mvc-core-developer-at-prishusoft-4493431297"
+  },
+  "unreconciled": {
+   "city": "Ahmedabad",
+   "logo": "UN",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/senior-python-developer-at-unreconciled-4501433527",
+   "website": "https://in.linkedin.com/jobs/view/senior-python-developer-at-unreconciled-4501433527"
+  },
+  "Arrow Electronics": {
+   "city": "Ahmedabad",
+   "logo": "AR",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/ai-ml-python-developer-at-arrow-electronics-4500855815",
+   "website": "https://in.linkedin.com/jobs/view/ai-ml-python-developer-at-arrow-electronics-4500855815"
+  },
+  "Accenture in India": {
+   "city": "Ahmedabad",
+   "logo": "AC",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/web-developer-at-accenture-in-india-4489445611",
+   "website": "https://in.linkedin.com/jobs/view/web-developer-at-accenture-in-india-4489445611"
+  },
+  "RCM-X": {
+   "city": "Ahmedabad",
+   "logo": "RC",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/senior-ai-engineer-%E2%80%93-tca-teammate-at-rcm-x-4498650227",
+   "website": "https://in.linkedin.com/jobs/view/senior-ai-engineer-%E2%80%93-tca-teammate-at-rcm-x-4498650227"
+  },
+  "atQor": {
+   "city": "Ahmedabad",
+   "logo": "AT",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/data-engineer-at-atqor-4497973755",
+   "website": "https://in.linkedin.com/jobs/view/data-engineer-at-atqor-4497973755"
+  },
+  "Milacron": {
+   "city": "Ahmedabad",
+   "logo": "MI",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/ai-bi-data-engineer-offshore-at-milacron-4429777179",
+   "website": "https://in.linkedin.com/jobs/view/ai-bi-data-engineer-offshore-at-milacron-4429777179"
+  },
+  "Adani Ports and SEZ": {
+   "city": "Ahmedabad",
+   "logo": "AD",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/sr-data-and-ai-specialist-at-adani-ports-and-sez-4448314624",
+   "website": "https://in.linkedin.com/jobs/view/sr-data-and-ai-specialist-at-adani-ports-and-sez-4448314624"
+  },
+  "Maxrotth Foods LTD": {
+   "city": "Ahmedabad",
+   "logo": "MA",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/data-analyst-at-maxrotth-foods-ltd-4494247275",
+   "website": "https://in.linkedin.com/jobs/view/data-analyst-at-maxrotth-foods-ltd-4494247275"
+  },
+  "Solvative": {
+   "city": "Ahmedabad",
+   "logo": "SO",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/data-engineer-immediate-joining-needed-at-solvative-4494108429",
+   "website": "https://in.linkedin.com/jobs/view/data-engineer-immediate-joining-needed-at-solvative-4494108429"
+  },
+  "Zorba AI": {
+   "city": "Ahmedabad",
+   "logo": "ZO",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/palantir-foundry-data-engineer-developer-at-zorba-ai-4499312676",
+   "website": "https://in.linkedin.com/jobs/view/palantir-foundry-data-engineer-developer-at-zorba-ai-4499312676"
+  },
+  "Rekruton Global IT Services": {
+   "city": "Ahmedabad",
+   "logo": "RE",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/data-scientist-iii-at-rekruton-global-it-services-4494789394",
+   "website": "https://in.linkedin.com/jobs/view/data-scientist-iii-at-rekruton-global-it-services-4494789394"
+  },
+  "GSTSahay": {
+   "city": "Ahmedabad",
+   "logo": "GS",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/data-scientist-executive-at-gstsahay-4490808894",
+   "website": "https://in.linkedin.com/jobs/view/data-scientist-executive-at-gstsahay-4490808894"
+  },
+  "Webito": {
+   "city": "Ahmedabad",
+   "logo": "WE",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/qa-analyst-at-webito-4495147494",
+   "website": "https://in.linkedin.com/jobs/view/qa-analyst-at-webito-4495147494"
+  },
+  "Script Assist": {
+   "city": "Ahmedabad",
+   "logo": "SC",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/qa-automation-engineer-playwright-typescript-at-script-assist-4498686850",
+   "website": "https://in.linkedin.com/jobs/view/qa-automation-engineer-playwright-typescript-at-script-assist-4498686850"
+  },
+  "TIGI HR": {
+   "city": "Ahmedabad",
+   "logo": "TI",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/quality-assurance-analyst-at-tigi-hr-4502115561",
+   "website": "https://in.linkedin.com/jobs/view/quality-assurance-analyst-at-tigi-hr-4502115561"
+  },
+  "Conga": {
+   "city": "Ahmedabad",
+   "logo": "CO",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/staff-quality-assurance-engineer-at-conga-4496936228",
+   "website": "https://in.linkedin.com/jobs/view/staff-quality-assurance-engineer-at-conga-4496936228"
+  },
+  "Kanerika Inc": {
+   "city": "Ahmedabad",
+   "logo": "KA",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/quality-assurance-engineer-at-kanerika-inc-4491147555",
+   "website": "https://in.linkedin.com/jobs/view/quality-assurance-engineer-at-kanerika-inc-4491147555"
+  },
+  "Adani Industry Cloud": {
+   "city": "Ahmedabad",
+   "logo": "AD",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/qa-engineer-at-adani-industry-cloud-4494330852",
+   "website": "https://in.linkedin.com/jobs/view/qa-engineer-at-adani-industry-cloud-4494330852"
+  },
+  "CIRCOR International, Inc.": {
+   "city": "Ahmedabad",
+   "logo": "CI",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/quality-engineer-at-circor-international-inc-4496318117",
+   "website": "https://in.linkedin.com/jobs/view/quality-engineer-at-circor-international-inc-4496318117"
+  },
+  "Gohil Technologies Pvt Ltd": {
+   "city": "Vadodara",
+   "logo": "GO",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/software-engineer-c%2B%2B-pyqt-qt-vc%2B%2B-at-gohil-technologies-pvt-ltd-4501398716",
+   "website": "https://in.linkedin.com/jobs/view/software-engineer-c%2B%2B-pyqt-qt-vc%2B%2B-at-gohil-technologies-pvt-ltd-4501398716"
+  },
+  "MRI Software": {
+   "city": "Vadodara",
+   "logo": "MR",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/software-engineer-iii-net-core-angular-at-mri-software-4497139030",
+   "website": "https://in.linkedin.com/jobs/view/software-engineer-iii-net-core-angular-at-mri-software-4497139030"
+  },
+  "Larsen & Toubro": {
+   "city": "Vadodara",
+   "logo": "LA",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/application-developer-at-larsen-toubro-4502770202",
+   "website": "https://in.linkedin.com/jobs/view/application-developer-at-larsen-toubro-4502770202"
+  },
+  "Mastercard": {
+   "city": "Vadodara",
+   "logo": "MA",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/senior-software-engineer-2-at-mastercard-4500758255",
+   "website": "https://in.linkedin.com/jobs/view/senior-software-engineer-2-at-mastercard-4500758255"
+  },
+  "Fluor Corporation": {
+   "city": "Vadodara",
+   "logo": "FL",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/full-stack-developer-angular-ui-at-fluor-corporation-4500427052",
+   "website": "https://in.linkedin.com/jobs/view/full-stack-developer-angular-ui-at-fluor-corporation-4500427052"
+  },
+  "Xylem": {
+   "city": "Vadodara",
+   "logo": "XY",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/senior-net-enterprise-software-developer-at-xylem-4483711954",
+   "website": "https://in.linkedin.com/jobs/view/senior-net-enterprise-software-developer-at-xylem-4483711954"
+  },
+  "True Tech Professionals": {
+   "city": "Vadodara",
+   "logo": "TR",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-true-tech-professionals-4499824488",
+   "website": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-true-tech-professionals-4499824488"
+  },
+  "AERZEN India": {
+   "city": "Vadodara",
+   "logo": "AE",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/sap-abap-consultant-developer-at-aerzen-india-4499836409",
+   "website": "https://in.linkedin.com/jobs/view/sap-abap-consultant-developer-at-aerzen-india-4499836409"
+  },
+  "NielsenIQ": {
+   "city": "Vadodara",
+   "logo": "NI",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/lead-data-scientist-at-nielseniq-4454494192",
+   "website": "https://in.linkedin.com/jobs/view/lead-data-scientist-at-nielseniq-4454494192"
+  },
+  "Centum Technologies": {
+   "city": "Vadodara",
+   "logo": "CE",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/infrastructure-developer-%E2%80%93-automation-devsecops-platform-engineering-at-centum-technologies-4500711766",
+   "website": "https://in.linkedin.com/jobs/view/infrastructure-developer-%E2%80%93-automation-devsecops-platform-engineering-at-centum-technologies-4500711766"
+  },
+  "Accelleron": {
+   "city": "Vadodara",
+   "logo": "AC",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/data-engineer-microsoft-fabric-at-accelleron-4497271947",
+   "website": "https://in.linkedin.com/jobs/view/data-engineer-microsoft-fabric-at-accelleron-4497271947"
+  },
+  "Linde Engineering": {
+   "city": "Vadodara",
+   "logo": "LI",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/data-engineer-i-plant-data-management-at-linde-engineering-4484030546",
+   "website": "https://in.linkedin.com/jobs/view/data-engineer-i-plant-data-management-at-linde-engineering-4484030546"
+  },
+  "Numerator": {
+   "city": "Vadodara",
+   "logo": "NU",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/qa-engineer-2-mobile-apps-at-numerator-4490044627",
+   "website": "https://in.linkedin.com/jobs/view/qa-engineer-2-mobile-apps-at-numerator-4490044627"
+  },
+  "ARCHER Transnational Systems Pvt. Ltd.": {
+   "city": "Vadodara",
+   "logo": "AR",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/quality-assurance-tester-at-archer-transnational-systems-pvt-ltd-4499995560",
+   "website": "https://in.linkedin.com/jobs/view/quality-assurance-tester-at-archer-transnational-systems-pvt-ltd-4499995560"
+  },
+  "Press Stamping Industries": {
+   "city": "Vadodara",
+   "logo": "PR",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/quality-engineer-at-press-stamping-industries-4492126936",
+   "website": "https://in.linkedin.com/jobs/view/quality-engineer-at-press-stamping-industries-4492126936"
+  },
+  "Tushar Trans Equipment Pvt. Ltd.": {
+   "city": "Vadodara",
+   "logo": "TU",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/qc-engineer-at-tushar-trans-equipment-pvt-ltd-4495699770",
+   "website": "https://in.linkedin.com/jobs/view/qc-engineer-at-tushar-trans-equipment-pvt-ltd-4495699770"
+  },
+  "Capco": {
+   "city": "Vadodara",
+   "logo": "CA",
+   "color": "#38bdf8",
+   "careers": "https://in.linkedin.com/jobs/view/java-sdet-capco-vadodara-at-capco-4495008112",
+   "website": "https://in.linkedin.com/jobs/view/java-sdet-capco-vadodara-at-capco-4495008112"
+  }
+ },
+ "jobs": [
+  {
+   "id": "J2001",
+   "title": "Senior Python Developer (Django)",
+   "company": "Simform",
+   "city": "Ahmedabad",
+   "salary": "₹8–14 LPA",
+   "experience": "experienced",
+   "level": "3-6 yrs",
+   "skills": [
+    "Python",
+    "Django",
+    "REST API",
+    "AWS",
+    "PostgreSQL"
+   ],
+   "summary": "Design and build scalable Django services for US-based SaaS clients. Own features end-to-end from schema design to deployment on AWS.",
+   "postedMinutesAgo": 3,
+   "applyUrl": "https://www.simform.com/careers/"
+  },
+  {
+   "id": "J2002",
+   "title": "AI/ML Engineer (LLMs)",
+   "company": "Simform",
+   "city": "Ahmedabad",
+   "salary": "₹10–18 LPA",
+   "experience": "experienced",
+   "level": "3-6 yrs",
+   "skills": [
+    "Python",
+    "Machine Learning",
+    "LLM",
+    "PyTorch",
+    "AWS"
+   ],
+   "summary": "Join the GenAI practice — build LLM-powered assistants, RAG pipelines and ML models for enterprise clients.",
+   "postedMinutesAgo": 45,
+   "applyUrl": "https://www.simform.com/careers/"
+  },
+  {
+   "id": "J2003",
+   "title": "DevOps Engineer (AWS)",
+   "company": "Simform",
+   "city": "Ahmedabad",
+   "salary": "₹8–13 LPA",
+   "experience": "experienced",
+   "level": "3-6 yrs",
+   "skills": [
+    "DevOps",
+    "AWS",
+    "Terraform",
+    "Docker",
+    "Kubernetes"
+   ],
+   "summary": "Manage cloud infrastructure for client products — Terraform IaC, EKS clusters and GitOps CI/CD pipelines.",
+   "postedMinutesAgo": 300,
+   "applyUrl": "https://www.simform.com/careers/"
+  },
+  {
+   "id": "J2004",
+   "title": "Senior .NET Developer",
+   "company": "TatvaSoft",
+   "city": "Ahmedabad",
+   "salary": "₹6–12 LPA",
+   "experience": "experienced",
+   "level": "4-8 yrs",
+   "skills": [
+    ".NET",
+    "C#",
+    "ASP.NET Core",
+    "Azure",
+    "SQL Server"
+   ],
+   "summary": "Enterprise web applications on the Microsoft stack for international clients. Azure cloud deployment experience preferred.",
+   "postedMinutesAgo": 12,
+   "applyUrl": "https://www.tatvasoft.com/career"
+  },
+  {
+   "id": "J2005",
+   "title": "Business Analyst",
+   "company": "TatvaSoft",
+   "city": "Ahmedabad",
+   "salary": "₹5–9 LPA",
+   "experience": "experienced",
+   "level": "3-6 yrs",
+   "skills": [
+    "Business Analyst",
+    "SQL",
+    "Jira",
+    "Agile",
+    "Documentation"
+   ],
+   "summary": "Gather client requirements for custom software projects and translate them into user stories, wireframes and API specs.",
+   "postedMinutesAgo": 1500,
+   "applyUrl": "https://www.tatvasoft.com/career"
+  },
+  {
+   "id": "J2006",
+   "title": "React.js Developer",
+   "company": "Radixweb",
+   "city": "Ahmedabad",
+   "salary": "₹5–9 LPA",
+   "experience": "experienced",
+   "level": "2-5 yrs",
+   "skills": [
+    "React",
+    "Redux",
+    "JavaScript",
+    "TypeScript",
+    "CSS3"
+   ],
+   "summary": "Build responsive React interfaces for product engineering projects. Component architecture and state management with Redux Toolkit.",
+   "postedMinutesAgo": 25,
+   "applyUrl": "https://radixweb.com/careers"
+  },
+  {
+   "id": "J2007",
+   "title": "QA Automation Engineer",
+   "company": "Radixweb",
+   "city": "Ahmedabad",
+   "salary": "₹4.5–8 LPA",
+   "experience": "experienced",
+   "level": "2-5 yrs",
+   "skills": [
+    "QA",
+    "Selenium",
+    "Java",
+    "TestNG",
+    "CI/CD"
+   ],
+   "summary": "Automated regression suites for enterprise clients. Framework design from scratch using Selenium, Java and Jenkins.",
+   "postedMinutesAgo": 360,
+   "applyUrl": "https://radixweb.com/careers"
+  },
+  {
+   "id": "J2008",
+   "title": "Embedded Software Engineer (C/C++)",
+   "company": "eInfochips",
+   "city": "Ahmedabad",
+   "salary": "₹6–11 LPA",
+   "experience": "experienced",
+   "level": "3-7 yrs",
+   "skills": [
+    "Embedded",
+    "C",
+    "C++",
+    "Linux",
+    "Device Drivers"
+   ],
+   "summary": "Product engineering for IoT and edge devices — board bring-up, device drivers and embedded Linux at our Ahmedabad HQ.",
+   "postedMinutesAgo": 35,
+   "applyUrl": "https://careers.smartrecruiters.com/EInfochips1"
+  },
+  {
+   "id": "J2009",
+   "title": "Data Scientist",
+   "company": "eInfochips",
+   "city": "Ahmedabad",
+   "salary": "₹9–15 LPA",
+   "experience": "experienced",
+   "level": "3-6 yrs",
+   "skills": [
+    "Data",
+    "Python",
+    "Machine Learning",
+    "SQL",
+    "Statistics"
+   ],
+   "summary": "Build predictive models and analytics solutions for semiconductor and IoT clients. Strong statistics and Python required.",
+   "postedMinutesAgo": 480,
+   "applyUrl": "https://careers.smartrecruiters.com/EInfochips1"
+  },
+  {
+   "id": "J2010",
+   "title": "PHP Developer (Laravel)",
+   "company": "Hidden Brains",
+   "city": "Ahmedabad",
+   "salary": "₹3.5–6 LPA",
+   "experience": "experienced",
+   "level": "1-4 yrs",
+   "skills": [
+    "PHP",
+    "Laravel",
+    "MySQL",
+    "jQuery",
+    "REST API"
+   ],
+   "summary": "Custom web portals and CRM systems in Laravel for international clients. CodeIgniter projects also in scope.",
+   "postedMinutesAgo": 55,
+   "applyUrl": "https://www.hiddenbrains.com/careers.html"
+  },
+  {
+   "id": "J2011",
+   "title": "Flutter Developer",
+   "company": "Hidden Brains",
+   "city": "Ahmedabad",
+   "salary": "₹4–8 LPA",
+   "experience": "experienced",
+   "level": "2-4 yrs",
+   "skills": [
+    "Flutter",
+    "Dart",
+    "Firebase",
+    "REST API",
+    "Mobile"
+   ],
+   "summary": "Cross-platform mobile apps for global clients. Publish to Play Store & App Store and own app performance end-to-end.",
+   "postedMinutesAgo": 2900,
+   "applyUrl": "https://www.hiddenbrains.com/careers.html"
+  },
+  {
+   "id": "J2012",
+   "title": "Node.js Backend Developer",
+   "company": "IndiaNIC",
+   "city": "Ahmedabad",
+   "salary": "₹6–10 LPA",
+   "experience": "experienced",
+   "level": "3-6 yrs",
+   "skills": [
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "Redis",
+    "Microservices"
+   ],
+   "summary": "High-throughput REST services for e-commerce and healthcare clients. Node + MongoDB core, Redis caching, Docker deploy.",
+   "postedMinutesAgo": 70,
+   "applyUrl": "https://www.indianic.com/careers"
+  },
+  {
+   "id": "J2013",
+   "title": "Android Developer (Kotlin)",
+   "company": "IndiaNIC",
+   "city": "Ahmedabad",
+   "salary": "₹5–9 LPA",
+   "experience": "experienced",
+   "level": "2-5 yrs",
+   "skills": [
+    "Android",
+    "Kotlin",
+    "Jetpack Compose",
+    "REST API",
+    "Mobile"
+   ],
+   "summary": "Native Android apps with modern Jetpack stack for US and UK clients. Play Store publishing experience essential.",
+   "postedMinutesAgo": 4300,
+   "applyUrl": "https://www.indianic.com/careers"
+  },
+  {
+   "id": "J2014",
+   "title": "Fresher — Software Engineer (2026 Batch)",
+   "company": "ManekTech",
+   "city": "Ahmedabad",
+   "salary": "₹3–4.5 LPA",
+   "experience": "fresher",
+   "level": "0-1 yrs",
+   "skills": [
+    "Java",
+    "Python",
+    "SQL",
+    "OOPs",
+    "Fresher"
+   ],
+   "summary": "Graduate trainee program across web and mobile stacks. Six months rotational training, then project allocation by aptitude.",
+   "postedMinutesAgo": 15,
+   "applyUrl": "https://www.manektech.com/career/"
+  },
+  {
+   "id": "J2015",
+   "title": "Flutter Mobile Developer",
+   "company": "OpenXcell",
+   "city": "Ahmedabad",
+   "salary": "₹4–8 LPA",
+   "experience": "experienced",
+   "level": "2-4 yrs",
+   "skills": [
+    "Flutter",
+    "Dart",
+    "Firebase",
+    "REST API",
+    "Mobile"
+   ],
+   "summary": "Cross-platform mobile apps for international clients. Own the full cycle from UI implementation to store release.",
+   "postedMinutesAgo": 22,
+   "applyUrl": "https://www.openxcell.com/company/career-and-culture"
+  },
+  {
+   "id": "J2016",
+   "title": "UI/UX Designer",
+   "company": "OpenXcell",
+   "city": "Ahmedabad",
+   "salary": "₹4.5–8 LPA",
+   "experience": "experienced",
+   "level": "2-5 yrs",
+   "skills": [
+    "UI/UX",
+    "Figma",
+    "Design Systems",
+    "Prototyping",
+    "User Research"
+   ],
+   "summary": "End-to-end product design for client apps — research, wireframes, high-fidelity UI and reusable design systems.",
+   "postedMinutesAgo": 1500,
+   "applyUrl": "https://www.openxcell.com/company/career-and-culture"
+  },
+  {
+   "id": "J2017",
+   "title": "Blockchain Developer (Ethereum / Solidity)",
+   "company": "SoluLab",
+   "city": "Ahmedabad",
+   "salary": "₹9–16 LPA",
+   "experience": "experienced",
+   "level": "3-6 yrs",
+   "skills": [
+    "Blockchain",
+    "Solidity",
+    "Web3.js",
+    "Ethereum",
+    "Node.js"
+   ],
+   "summary": "Develop smart contracts and dApps for fintech and DeFi clients. Security audits and gas optimization included in scope.",
+   "postedMinutesAgo": 40,
+   "applyUrl": "https://www.solulab.com/career/"
+  },
+  {
+   "id": "J2018",
+   "title": "React Native Developer",
+   "company": "Vrinsoft",
+   "city": "Ahmedabad",
+   "salary": "₹4.5–8 LPA",
+   "experience": "experienced",
+   "level": "2-4 yrs",
+   "skills": [
+    "React Native",
+    "JavaScript",
+    "Redux",
+    "iOS",
+    "Android"
+   ],
+   "summary": "Cross-platform mobile development for app-store clients. Live app portfolio and Redux state management required.",
+   "postedMinutesAgo": 95,
+   "applyUrl": "https://www.vrinsofts.com/career.html"
+  },
+  {
+   "id": "J2019",
+   "title": "Business Development Manager — IT Services",
+   "company": "Sapphire Software Solutions",
+   "city": "Ahmedabad",
+   "salary": "₹6–12 LPA + incentives",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    "B2B Sales",
+    "CRM",
+    "US Market",
+    "Lead Generation",
+    "SaaS"
+   ],
+   "summary": "Own the US and UK sales pipeline for custom software services. Night-shift allowance and quarterly incentives.",
+   "postedMinutesAgo": 280,
+   "applyUrl": "https://www.sapphiresolutions.net/careers"
+  },
+  {
+   "id": "J2020",
+   "title": "Data Analyst (Power BI)",
+   "company": "TechMayntra",
+   "city": "Ahmedabad",
+   "salary": "₹4.5–7 LPA",
+   "experience": "experienced",
+   "level": "2-4 yrs",
+   "skills": [
+    "Data",
+    "Power BI",
+    "SQL",
+    "Excel",
+    "DAX"
+   ],
+   "summary": "Build dashboards and reports for retail and healthcare clients. Strong SQL and data-modelling skills required.",
+   "postedMinutesAgo": 90,
+   "applyUrl": "https://techmayntra.com/careers/"
+  },
+  {
+   "id": "J2021",
+   "title": "Angular Developer",
+   "company": "Ahex Technologies",
+   "city": "Ahmedabad",
+   "salary": "₹4–7 LPA",
+   "experience": "experienced",
+   "level": "1-4 yrs",
+   "skills": [
+    "Angular",
+    "TypeScript",
+    "RxJS",
+    "Material UI",
+    "REST API"
+   ],
+   "summary": "Enterprise dashboards in Angular 17+. Component architecture and state management with NgRx.",
+   "postedMinutesAgo": 600,
+   "applyUrl": "https://www.ahex.co/careers"
+  },
+  {
+   "id": "J2022",
+   "title": "WordPress Developer",
+   "company": "iFlair",
+   "city": "Ahmedabad",
+   "salary": "₹3–5 LPA",
+   "experience": "experienced",
+   "level": "1-3 yrs",
+   "skills": [
+    "WordPress",
+    "Elementor",
+    "PHP",
+    "WooCommerce",
+    "SEO"
+   ],
+   "summary": "Theme development, plugin customization and WooCommerce stores for international clients.",
+   "postedMinutesAgo": 1020,
+   "applyUrl": "https://www.iflair.com/career/"
+  },
+  {
+   "id": "J2023",
+   "title": "QA Automation Engineer (Selenium)",
+   "company": "SPEC INDIA",
+   "city": "Ahmedabad",
+   "salary": "₹5–8 LPA",
+   "experience": "experienced",
+   "level": "2-5 yrs",
+   "skills": [
+    "QA",
+    "Selenium",
+    "Java",
+    "TestNG",
+    "API Testing"
+   ],
+   "summary": "Automated regression suites for enterprise clients. Framework design from scratch using Selenium and Java.",
+   "postedMinutesAgo": 140,
+   "applyUrl": "https://www.spec-india.com/current-opening"
+  },
+  {
+   "id": "J2024",
+   "title": "UI/UX Designer",
+   "company": "7Span",
+   "city": "Ahmedabad",
+   "salary": "₹4.5–8 LPA",
+   "experience": "experienced",
+   "level": "2-5 yrs",
+   "skills": [
+    "UI/UX",
+    "Figma",
+    "Webflow",
+    "Design Systems",
+    "User Research"
+   ],
+   "summary": "Design websites and web apps for global brands — research, wireframes, high-fidelity UI and design systems.",
+   "postedMinutesAgo": 390,
+   "applyUrl": "https://7span.com/careers"
+  },
+  {
+   "id": "J2025",
+   "title": "React.js Frontend Developer",
+   "company": "Rishabh Software",
+   "city": "Vadodara",
+   "salary": "₹5–9 LPA",
+   "experience": "experienced",
+   "level": "2-5 yrs",
+   "skills": [
+    "React",
+    "Redux",
+    "JavaScript",
+    "TypeScript",
+    "CSS3"
+   ],
+   "summary": "Build responsive React interfaces for enterprise web apps. Work with design and backend teams at our Vadodara HQ.",
+   "postedMinutesAgo": 9,
+   "applyUrl": "https://www.rishabhsoft.com/careers"
+  },
+  {
+   "id": "J2026",
+   "title": "Azure Cloud Engineer",
+   "company": "Rishabh Software",
+   "city": "Vadodara",
+   "salary": "₹8–14 LPA",
+   "experience": "experienced",
+   "level": "3-7 yrs",
+   "skills": [
+    "Azure",
+    "DevOps",
+    "PowerShell",
+    "ARM Templates",
+    "CI/CD"
+   ],
+   "summary": "Design and operate Azure landing zones for enterprise clients. IaC with ARM/Bicep and Azure DevOps pipelines.",
+   "postedMinutesAgo": 420,
+   "applyUrl": "https://www.rishabhsoft.com/careers"
+  },
+  {
+   "id": "J2027",
+   "title": "Embedded Software Engineer — Automotive",
+   "company": "L&T Technology Services",
+   "city": "Vadodara",
+   "salary": "₹6–11 LPA",
+   "experience": "experienced",
+   "level": "3-7 yrs",
+   "skills": [
+    "Embedded",
+    "C",
+    "C++",
+    "AUTOSAR",
+    "CAN"
+   ],
+   "summary": "Automotive-grade embedded systems at our Vadodara engineering centre. AUTOSAR and CAN protocol experience essential.",
+   "postedMinutesAgo": 52,
+   "applyUrl": "https://www.ltts.com/careers"
+  },
+  {
+   "id": "J2028",
+   "title": ".NET Full Stack Developer",
+   "company": "Novumlogic",
+   "city": "Vadodara",
+   "salary": "₹5–9 LPA",
+   "experience": "experienced",
+   "level": "2-5 yrs",
+   "skills": [
+    ".NET",
+    "C#",
+    "ASP.NET Core",
+    "Angular",
+    "SQL Server"
+   ],
+   "summary": "Enterprise web applications on the Microsoft stack. Microservices migration project for a US logistics client.",
+   "postedMinutesAgo": 68,
+   "applyUrl": "https://novumlogic.com/"
+  },
+  {
+   "id": "J2029",
+   "title": "Fresher — Web Developer Intern (Stipend)",
+   "company": "Pavans Group",
+   "city": "Vadodara",
+   "salary": "₹15–25k /month",
+   "experience": "fresher",
+   "level": "0-1 yrs",
+   "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "WordPress",
+    "PHP",
+    "Fresher"
+   ],
+   "summary": "Six-month paid internship leading to a full-time role. Work on live client websites from week one.",
+   "postedMinutesAgo": 170,
+   "applyUrl": "https://pavansgroup.com/careers"
+  },
+  {
+   "id": "J2030",
+   "title": "DevOps Engineer (AWS)",
+   "company": "Atyantik Technologies",
+   "city": "Vadodara",
+   "salary": "₹8–13 LPA",
+   "experience": "experienced",
+   "level": "3-6 yrs",
+   "skills": [
+    "DevOps",
+    "AWS",
+    "Terraform",
+    "Docker",
+    "Kubernetes"
+   ],
+   "summary": "Manage cloud infrastructure for 20+ client products. Terraform IaC, EKS clusters and GitOps pipelines.",
+   "postedMinutesAgo": 480,
+   "applyUrl": "https://atyantik.com/careers"
+  },
+  {
+   "id": "J2031",
+   "title": "Business Analyst — Fintech",
+   "company": "Collonmade",
+   "city": "Vadodara",
+   "salary": "₹6–10 LPA",
+   "experience": "experienced",
+   "level": "3-6 yrs",
+   "skills": [
+    "Business Analyst",
+    "Fintech",
+    "SQL",
+    "Jira",
+    "Agile"
+   ],
+   "summary": "Gather requirements for digital banking products and translate them into user stories and API specs.",
+   "postedMinutesAgo": 1800,
+   "applyUrl": "https://collonmade.com/careers"
+  },
+  {
+   "id": "J2032",
+   "title": "Junior React.js Developer",
+   "company": "Radixweb",
+   "city": "Ahmedabad",
+   "salary": "₹4–6 LPA",
+   "experience": "fresher",
+   "level": "0-2 yrs",
+   "skills": [
+    "React",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Fresher"
+   ],
+   "summary": "Entry-level React role with mentored onboarding — build UI components for live client projects under senior guidance.",
+   "postedMinutesAgo": 0,
+   "applyUrl": "https://radixweb.com/careers",
+   "postDelayMinutes": 2
+  },
+  {
+   "id": "L01101210",
+   "title": "Data Systems Software Engineer 2",
+   "company": "Oracle",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Data"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/data-systems-software-engineer-2-at-oracle-4501101210",
+   "postedIso": "2026-12-16",
+   "source": "linkedin",
+   "liUrn": "4501101210",
+   "active": true
+  },
+  {
+   "id": "L99556428",
+   "title": "Senior .NET Core Developer",
+   "company": "Tata Electronics",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    ".NET"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/senior-net-core-developer-at-tata-electronics-4499556428",
+   "postedIso": "2026-12-12",
+   "source": "linkedin",
+   "liUrn": "4499556428",
+   "active": true
+  },
+  {
+   "id": "L01103137",
+   "title": "Software Developer 3",
+   "company": "Oracle",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "IT"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-developer-3-at-oracle-4501103137",
+   "postedIso": "2026-12-16",
+   "source": "linkedin",
+   "liUrn": "4501103137",
+   "active": true
+  },
+  {
+   "id": "L92295117",
+   "title": "Dotnet Developer",
+   "company": "Prudent Corporate Advisory Services Ltd.",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "IT"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/dotnet-developer-at-prudent-corporate-advisory-services-ltd-4492295117",
+   "postedIso": "2026-11-19",
+   "source": "linkedin",
+   "liUrn": "4492295117",
+   "active": true
+  },
+  {
+   "id": "L96922944",
+   "title": "Senior Full-Stack Engineer – (React / TypeScript / Python / Snowflake)",
+   "company": "Trading Technologies",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    "React",
+    "Python"
+   ],
+   "summary": "Live posting synced from LinkedIn — Greater Ahmedabad Area. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-%E2%80%93-react-typescript-python-snowflake-at-trading-technologies-4496922944",
+   "postedIso": "2026-12-02",
+   "source": "linkedin",
+   "liUrn": "4496922944",
+   "active": true
+  },
+  {
+   "id": "L01645403",
+   "title": "Sr. .Net Developer | 5+ years | Immediate Joiner | Ahmedabad",
+   "company": "Infilon Technologies Pvt ltd",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    ".NET"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/sr-net-developer-5%2B-years-immediate-joiner-ahmedabad-at-infilon-technologies-pvt-ltd-4501645403",
+   "postedIso": "2026-12-17",
+   "source": "linkedin",
+   "liUrn": "4501645403",
+   "active": true
+  },
+  {
+   "id": "L96834985",
+   "title": "Senior Full-Stack Engineer – (React / TypeScript / Python / Snowflake)",
+   "company": "Neurensic",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    "React",
+    "Python"
+   ],
+   "summary": "Live posting synced from LinkedIn — Greater Ahmedabad Area. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/senior-full-stack-engineer-%E2%80%93-react-typescript-python-snowflake-at-neurensic-4496834985",
+   "postedIso": "2026-12-08",
+   "source": "linkedin",
+   "liUrn": "4496834985",
+   "active": true
+  },
+  {
+   "id": "L97607584",
+   "title": "Senior Software Engineer- .Net+Angular",
+   "company": "Azilen Technologies",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    "Angular",
+    ".NET"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/senior-software-engineer-net%2Bangular-at-azilen-technologies-4497607584",
+   "postedIso": "2026-12-02",
+   "source": "linkedin",
+   "liUrn": "4497607584",
+   "active": true
+  },
+  {
+   "id": "L88710018",
+   "title": "Software Developer [Python + PostgreSQL]",
+   "company": "Ishan Technologies",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Python"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-developer-python-%2B-postgresql-at-ishan-technologies-4488710018",
+   "postedIso": "2026-11-25",
+   "source": "linkedin",
+   "liUrn": "4488710018",
+   "active": true
+  },
+  {
+   "id": "L93431297",
+   "title": "ASP.NET MVC/Core Developer",
+   "company": "PRISHUSOFT",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    ".NET"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/asp-net-mvc-core-developer-at-prishusoft-4493431297",
+   "postedIso": "2026-11-25",
+   "source": "linkedin",
+   "liUrn": "4493431297",
+   "active": true
+  },
+  {
+   "id": "L01433527",
+   "title": "Senior Python Developer",
+   "company": "unreconciled",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    "Python"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/senior-python-developer-at-unreconciled-4501433527",
+   "postedIso": "2026-12-15",
+   "source": "linkedin",
+   "liUrn": "4501433527",
+   "active": true
+  },
+  {
+   "id": "L00855815",
+   "title": "AI ML Python Developer",
+   "company": "Arrow Electronics",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Python",
+    "AI"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/ai-ml-python-developer-at-arrow-electronics-4500855815",
+   "postedIso": "2026-12-10",
+   "source": "linkedin",
+   "liUrn": "4500855815",
+   "active": true
+  },
+  {
+   "id": "L96945206",
+   "title": "Senior AI Engineer – TCA Teammate",
+   "company": "Trading Technologies",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    "AI"
+   ],
+   "summary": "Live posting synced from LinkedIn — Greater Ahmedabad Area. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/senior-ai-engineer-%E2%80%93-tca-teammate-at-trading-technologies-4496945206",
+   "postedIso": "2026-12-02",
+   "source": "linkedin",
+   "liUrn": "4496945206",
+   "active": true
+  },
+  {
+   "id": "L96930739",
+   "title": "Senior Platform Engineer (AWS/Python/Snowflake)",
+   "company": "Trading Technologies",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    "Python",
+    "AWS"
+   ],
+   "summary": "Live posting synced from LinkedIn — Greater Ahmedabad Area. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/senior-platform-engineer-aws-python-snowflake-at-trading-technologies-4496930739",
+   "postedIso": "2026-12-02",
+   "source": "linkedin",
+   "liUrn": "4496930739",
+   "active": true
+  },
+  {
+   "id": "L96855021",
+   "title": "Senior Platform Engineer (AWS/Python/Snowflake)",
+   "company": "Neurensic",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    "Python",
+    "AWS"
+   ],
+   "summary": "Live posting synced from LinkedIn — Greater Ahmedabad Area. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/senior-platform-engineer-aws-python-snowflake-at-neurensic-4496855021",
+   "postedIso": "2026-12-08",
+   "source": "linkedin",
+   "liUrn": "4496855021",
+   "active": true
+  },
+  {
+   "id": "L89445611",
+   "title": "Web Developer",
+   "company": "Accenture in India",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "IT"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/web-developer-at-accenture-in-india-4489445611",
+   "postedIso": "2026-12-01",
+   "source": "linkedin",
+   "liUrn": "4489445611",
+   "active": true
+  },
+  {
+   "id": "L82849314",
+   "title": "Artificial Intelligence Engineer",
+   "company": "Simform",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "IT"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/artificial-intelligence-engineer-at-simform-4482849314",
+   "postedIso": "2026-12-11",
+   "source": "linkedin",
+   "liUrn": "4482849314",
+   "active": true
+  },
+  {
+   "id": "L97602693",
+   "title": "Technical Lead- ROR/Python",
+   "company": "Azilen Technologies",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    "Python"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/technical-lead-ror-python-at-azilen-technologies-4497602693",
+   "postedIso": "2026-12-02",
+   "source": "linkedin",
+   "liUrn": "4497602693",
+   "active": true
+  },
+  {
+   "id": "L98650227",
+   "title": "Senior AI Engineer – TCA Teammate",
+   "company": "RCM-X",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    "AI"
+   ],
+   "summary": "Live posting synced from LinkedIn — Greater Ahmedabad Area. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/senior-ai-engineer-%E2%80%93-tca-teammate-at-rcm-x-4498650227",
+   "postedIso": "2026-12-07",
+   "source": "linkedin",
+   "liUrn": "4498650227",
+   "active": true
+  },
+  {
+   "id": "L97973755",
+   "title": "Data Engineer",
+   "company": "atQor",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Data"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/data-engineer-at-atqor-4497973755",
+   "postedIso": "2026-12-09",
+   "source": "linkedin",
+   "liUrn": "4497973755",
+   "active": true
+  },
+  {
+   "id": "L29777179",
+   "title": "AI / BI Data Engineer (Offshore)",
+   "company": "Milacron",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Data",
+    "AI"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/ai-bi-data-engineer-offshore-at-milacron-4429777179",
+   "postedIso": "2026-12-06",
+   "source": "linkedin",
+   "liUrn": "4429777179",
+   "active": true
+  },
+  {
+   "id": "L03052353",
+   "title": "Sr. Data Engineer",
+   "company": "Simform",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    "Data"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/sr-data-engineer-at-simform-4503052353",
+   "postedIso": "2026-12-16",
+   "source": "linkedin",
+   "liUrn": "4503052353",
+   "active": true
+  },
+  {
+   "id": "L48314624",
+   "title": "Sr Data and AI specialist",
+   "company": "Adani Ports and SEZ",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    "Data",
+    "AI"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/sr-data-and-ai-specialist-at-adani-ports-and-sez-4448314624",
+   "postedIso": "2026-12-09",
+   "source": "linkedin",
+   "liUrn": "4448314624",
+   "active": true
+  },
+  {
+   "id": "L94247275",
+   "title": "Data Analyst",
+   "company": "Maxrotth Foods LTD",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Data"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/data-analyst-at-maxrotth-foods-ltd-4494247275",
+   "postedIso": "2026-11-28",
+   "source": "linkedin",
+   "liUrn": "4494247275",
+   "active": true
+  },
+  {
+   "id": "L94108429",
+   "title": "Data Engineer [Immediate Joining Needed]",
+   "company": "Solvative",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Data"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/data-engineer-immediate-joining-needed-at-solvative-4494108429",
+   "postedIso": "2026-11-24",
+   "source": "linkedin",
+   "liUrn": "4494108429",
+   "active": true
+  },
+  {
+   "id": "L95239051",
+   "title": "Simform Solutions - Snowflake Data Engineer",
+   "company": "Simform",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Data"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/simform-solutions-snowflake-data-engineer-at-simform-4495239051",
+   "postedIso": "2026-11-26",
+   "source": "linkedin",
+   "liUrn": "4495239051",
+   "active": true
+  },
+  {
+   "id": "L99312676",
+   "title": "Palantir Foundry Data Engineer / Developer",
+   "company": "Zorba AI",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Data"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/palantir-foundry-data-engineer-developer-at-zorba-ai-4499312676",
+   "postedIso": "2026-12-09",
+   "source": "linkedin",
+   "liUrn": "4499312676",
+   "active": true
+  },
+  {
+   "id": "L94789394",
+   "title": "Data Scientist III",
+   "company": "Rekruton Global IT Services",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Data"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/data-scientist-iii-at-rekruton-global-it-services-4494789394",
+   "postedIso": "2026-11-25",
+   "source": "linkedin",
+   "liUrn": "4494789394",
+   "active": true
+  },
+  {
+   "id": "L90808894",
+   "title": "Data Scientist Executive",
+   "company": "GSTSahay",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Data"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/data-scientist-executive-at-gstsahay-4490808894",
+   "postedIso": "2026-11-17",
+   "source": "linkedin",
+   "liUrn": "4490808894",
+   "active": true
+  },
+  {
+   "id": "L95147494",
+   "title": "QA Analyst",
+   "company": "Webito",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "QA",
+    "Qa"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/qa-analyst-at-webito-4495147494",
+   "postedIso": "2026-12-02",
+   "source": "linkedin",
+   "liUrn": "4495147494",
+   "active": true
+  },
+  {
+   "id": "L98686850",
+   "title": "QA Automation Engineer - Playwright & TypeScript",
+   "company": "Script Assist",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "QA",
+    "Qa"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/qa-automation-engineer-playwright-typescript-at-script-assist-4498686850",
+   "postedIso": "2026-12-08",
+   "source": "linkedin",
+   "liUrn": "4498686850",
+   "active": true
+  },
+  {
+   "id": "L98691512",
+   "title": "Senior QA Automation Engineer – Playwright & TypeScript",
+   "company": "Script Assist",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    "QA",
+    "Qa"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/senior-qa-automation-engineer-%E2%80%93-playwright-typescript-at-script-assist-4498691512",
+   "postedIso": "2026-12-08",
+   "source": "linkedin",
+   "liUrn": "4498691512",
+   "active": true
+  },
+  {
+   "id": "L02115561",
+   "title": "Quality Assurance Analyst",
+   "company": "TIGI HR",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Qa"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/quality-assurance-analyst-at-tigi-hr-4502115561",
+   "postedIso": "2026-12-16",
+   "source": "linkedin",
+   "liUrn": "4502115561",
+   "active": true
+  },
+  {
+   "id": "L96936228",
+   "title": "Staff Quality Assurance Engineer",
+   "company": "Conga",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    "Qa"
+   ],
+   "summary": "Live posting synced from LinkedIn — Greater Ahmedabad Area. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/staff-quality-assurance-engineer-at-conga-4496936228",
+   "postedIso": "2026-12-02",
+   "source": "linkedin",
+   "liUrn": "4496936228",
+   "active": true
+  },
+  {
+   "id": "L91147555",
+   "title": "Quality Assurance Engineer",
+   "company": "Kanerika Inc",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Qa"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/quality-assurance-engineer-at-kanerika-inc-4491147555",
+   "postedIso": "2026-11-17",
+   "source": "linkedin",
+   "liUrn": "4491147555",
+   "active": true
+  },
+  {
+   "id": "L94330852",
+   "title": "QA Engineer",
+   "company": "Adani Industry Cloud",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "QA",
+    "Qa"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/qa-engineer-at-adani-industry-cloud-4494330852",
+   "postedIso": "2026-11-24",
+   "source": "linkedin",
+   "liUrn": "4494330852",
+   "active": true
+  },
+  {
+   "id": "L96318117",
+   "title": "Quality Engineer",
+   "company": "CIRCOR International, Inc.",
+   "city": "Ahmedabad",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Qa"
+   ],
+   "summary": "Live posting synced from LinkedIn — Ahmedabad, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/quality-engineer-at-circor-international-inc-4496318117",
+   "postedIso": "2026-11-30",
+   "source": "linkedin",
+   "liUrn": "4496318117",
+   "active": true
+  },
+  {
+   "id": "L01398716",
+   "title": "Software engineer (C++, pyqt, Qt, VC++)",
+   "company": "Gohil Technologies Pvt Ltd",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "IT"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-c%2B%2B-pyqt-qt-vc%2B%2B-at-gohil-technologies-pvt-ltd-4501398716",
+   "postedIso": "2026-12-11",
+   "source": "linkedin",
+   "liUrn": "4501398716",
+   "active": true
+  },
+  {
+   "id": "L97139030",
+   "title": "Software Engineer III - .Net Core & Angular",
+   "company": "MRI Software",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Angular",
+    ".NET"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-iii-net-core-angular-at-mri-software-4497139030",
+   "postedIso": "2026-12-03",
+   "source": "linkedin",
+   "liUrn": "4497139030",
+   "active": true
+  },
+  {
+   "id": "L02770202",
+   "title": "Application Developer",
+   "company": "Larsen & Toubro",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "IT"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/application-developer-at-larsen-toubro-4502770202",
+   "postedIso": "2026-12-15",
+   "source": "linkedin",
+   "liUrn": "4502770202",
+   "active": true
+  },
+  {
+   "id": "L00758255",
+   "title": "Senior Software Engineer-2",
+   "company": "Mastercard",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    "IT"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/senior-software-engineer-2-at-mastercard-4500758255",
+   "postedIso": "2026-12-15",
+   "source": "linkedin",
+   "liUrn": "4500758255",
+   "active": true
+  },
+  {
+   "id": "L00427052",
+   "title": "Full Stack Developer Angular UI",
+   "company": "Fluor Corporation",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Angular",
+    "Full Stack"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/full-stack-developer-angular-ui-at-fluor-corporation-4500427052",
+   "postedIso": "2026-12-09",
+   "source": "linkedin",
+   "liUrn": "4500427052",
+   "active": true
+  },
+  {
+   "id": "L83711954",
+   "title": "Senior .NET Enterprise Software Developer",
+   "company": "Xylem",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    ".NET"
+   ],
+   "summary": "Live posting synced from LinkedIn — Greater Vadodara Area. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/senior-net-enterprise-software-developer-at-xylem-4483711954",
+   "postedIso": "2026-12-08",
+   "source": "linkedin",
+   "liUrn": "4483711954",
+   "active": true
+  },
+  {
+   "id": "L04570938",
+   "title": "Software Engineer (Dotnet, Angular/React)",
+   "company": "MRI Software",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "React",
+    "Angular"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/software-engineer-dotnet-angular-react-at-mri-software-4404570938",
+   "postedIso": "2026-12-04",
+   "source": "linkedin",
+   "liUrn": "4404570938",
+   "active": true
+  },
+  {
+   "id": "L02648905",
+   "title": "AI Full Stack Engineer",
+   "company": "Xylem",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Full Stack",
+    "AI"
+   ],
+   "summary": "Live posting synced from LinkedIn — Greater Vadodara Area. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/ai-full-stack-engineer-at-xylem-4502648905",
+   "postedIso": "2026-12-15",
+   "source": "linkedin",
+   "liUrn": "4502648905",
+   "active": true
+  },
+  {
+   "id": "L99824488",
+   "title": "Full Stack Engineer",
+   "company": "True Tech Professionals",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Full Stack"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-true-tech-professionals-4499824488",
+   "postedIso": "2026-12-08",
+   "source": "linkedin",
+   "liUrn": "4499824488",
+   "active": true
+  },
+  {
+   "id": "L99836409",
+   "title": "SAP ABAP Consultant/Developer",
+   "company": "AERZEN India",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "IT"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/sap-abap-consultant-developer-at-aerzen-india-4499836409",
+   "postedIso": "2026-12-08",
+   "source": "linkedin",
+   "liUrn": "4499836409",
+   "active": true
+  },
+  {
+   "id": "L54494192",
+   "title": "Lead Data Scientist",
+   "company": "NielsenIQ",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    "Data"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/lead-data-scientist-at-nielseniq-4454494192",
+   "postedIso": "2026-12-03",
+   "source": "linkedin",
+   "liUrn": "4454494192",
+   "active": true
+  },
+  {
+   "id": "L00711766",
+   "title": "Infrastructure Developer – Automation, DevSecOps & Platform Engineering",
+   "company": "Centum Technologies",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "IT"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/infrastructure-developer-%E2%80%93-automation-devsecops-platform-engineering-at-centum-technologies-4500711766",
+   "postedIso": "2026-12-15",
+   "source": "linkedin",
+   "liUrn": "4500711766",
+   "active": true
+  },
+  {
+   "id": "L75589412",
+   "title": "AI Software Engineer III",
+   "company": "MRI Software",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "AI"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/ai-software-engineer-iii-at-mri-software-4475589412",
+   "postedIso": "2026-12-15",
+   "source": "linkedin",
+   "liUrn": "4475589412",
+   "active": true
+  },
+  {
+   "id": "L25379179",
+   "title": "Sr. Manager - Data Science",
+   "company": "NielsenIQ",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "5-10 yrs",
+   "skills": [
+    "Data"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/sr-manager-data-science-at-nielseniq-4325379179",
+   "postedIso": "2026-12-04",
+   "source": "linkedin",
+   "liUrn": "4325379179",
+   "active": true
+  },
+  {
+   "id": "L97271947",
+   "title": "Data Engineer (Microsoft Fabric)",
+   "company": "Accelleron",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Data"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/data-engineer-microsoft-fabric-at-accelleron-4497271947",
+   "postedIso": "2026-12-02",
+   "source": "linkedin",
+   "liUrn": "4497271947",
+   "active": true
+  },
+  {
+   "id": "L02660643",
+   "title": "Forward Deployed Full Stack Engineer",
+   "company": "Xylem",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Full Stack"
+   ],
+   "summary": "Live posting synced from LinkedIn — Greater Vadodara Area. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/forward-deployed-full-stack-engineer-at-xylem-4502660643",
+   "postedIso": "2026-12-15",
+   "source": "linkedin",
+   "liUrn": "4502660643",
+   "active": true
+  },
+  {
+   "id": "L84030546",
+   "title": "Data Engineer I-Plant Data Management",
+   "company": "Linde Engineering",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Data"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/data-engineer-i-plant-data-management-at-linde-engineering-4484030546",
+   "postedIso": "2026-12-10",
+   "source": "linkedin",
+   "liUrn": "4484030546",
+   "active": true
+  },
+  {
+   "id": "L90044627",
+   "title": "QA Engineer 2 - Mobile Apps",
+   "company": "Numerator",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "QA",
+    "Qa"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/qa-engineer-2-mobile-apps-at-numerator-4490044627",
+   "postedIso": "2026-12-03",
+   "source": "linkedin",
+   "liUrn": "4490044627",
+   "active": true
+  },
+  {
+   "id": "L99995560",
+   "title": "Quality Assurance Tester",
+   "company": "ARCHER Transnational Systems Pvt. Ltd.",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Qa"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/quality-assurance-tester-at-archer-transnational-systems-pvt-ltd-4499995560",
+   "postedIso": "2026-12-14",
+   "source": "linkedin",
+   "liUrn": "4499995560",
+   "active": true
+  },
+  {
+   "id": "L62814209",
+   "title": "Test Engineer",
+   "company": "Xylem",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Qa"
+   ],
+   "summary": "Live posting synced from LinkedIn — Greater Vadodara Area. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/test-engineer-at-xylem-4462814209",
+   "postedIso": "2026-11-28",
+   "source": "linkedin",
+   "liUrn": "4462814209",
+   "active": true
+  },
+  {
+   "id": "L92126936",
+   "title": "Quality Engineer",
+   "company": "Press Stamping Industries",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Qa"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/quality-engineer-at-press-stamping-industries-4492126936",
+   "postedIso": "2026-11-19",
+   "source": "linkedin",
+   "liUrn": "4492126936",
+   "active": true
+  },
+  {
+   "id": "L95699770",
+   "title": "QC Engineer",
+   "company": "Tushar Trans Equipment Pvt. Ltd.",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Qa"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/qc-engineer-at-tushar-trans-equipment-pvt-ltd-4495699770",
+   "postedIso": "2026-11-30",
+   "source": "linkedin",
+   "liUrn": "4495699770",
+   "active": true
+  },
+  {
+   "id": "L95008112",
+   "title": "Java SDET - Capco - Vadodara",
+   "company": "Capco",
+   "city": "Vadodara",
+   "salary": "",
+   "experience": "experienced",
+   "level": "1-5 yrs",
+   "skills": [
+    "Java",
+    "Qa"
+   ],
+   "summary": "Live posting synced from LinkedIn — Vadodara, Gujarat, India. Click Apply to view the full description and apply on LinkedIn.",
+   "applyUrl": "https://in.linkedin.com/jobs/view/java-sdet-capco-vadodara-at-capco-4495008112",
+   "postedIso": "2026-11-26",
+   "source": "linkedin",
+   "liUrn": "4495008112",
+   "active": true
+  }
+ ],
+ "lastSynced": "2026-12-17 05:55 UTC"
+}
